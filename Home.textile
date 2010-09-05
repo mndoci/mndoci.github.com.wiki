@@ -3,3 +3,4 @@ This Wiki accompanies my [[portal page|http://mndoci.github.com]]
 h2. Pages
 
 * [[Computing in the Cloud]]
+* [[Life Science Apps on AWS]]
