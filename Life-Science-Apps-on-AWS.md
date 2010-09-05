@@ -1,11 +1,45 @@
-Here is a list of life science focussed applications that I know about that run on [[AWS|http://aws.amazon.com]]
+Here is a list of life science focussed applications that I know about that run on [[AWS|http://aws.amazon.com]] or [[Amazon Elastic MapReduce|http://aws.amazon.com/elasticmapreduce]].  Note that Elastic MapReduce apps can be run on a "roll it yourself" Hadoop cluster on EC2 as well
 
 * Application: [[Galaxy|http://bitbucket.org/galaxy/galaxy-central/wiki/cloud]]
  	* Type: AMI
 	* AMI ID: ami-9724c7fe & ami-1430d27
 	* Notes: One stop shop for sequence analysis from Anton Nekurotenko at Penn State and James Taylor from Emory.  Also take a look at http://usegalaxy.org/cloud
 
-* Application: [[Crossbow|http://bowtie-bio.sourceforge.net/cr...ow/index.shtml]]
-	* Type: AMI
+* Application: [[Crossbow|http://bowtie-bio.sourceforge.net/crossbow/index.shtml]]
+	* Type: AMI, Elastic MapReduce
 	* AMI ID: ami-6aa34003 & ami-f85fbf91
-	* Notes: From Ben Langmead and Michael Schatz.  Combines Bowtie & SoapSNP
+	* Notes: From Ben Langmead and Michael Schatz.  Combines Bowtie & SoapSNP.  Optimized as an Elastic MapReduce application
+
+* Application: [[Cloudburst|http://sourceforge.net/apps/mediawiki/cloudburst-bio/index.php?title=CloudBurst]]
+	* Type: Elastic MapReduce
+	* Notes: From Mike Schatz.  RMAP-like read mapping Hadoop application
+	
+* Application: [[Myrna|http://bowtie-bio.sourceforge.net/myrna/index.shtml]]
+	* Type: Elastic MapReduce
+	* Notes: From Ben Langmead.  Includes a [[Web-UI|http://bio-cloud-1449786154.us-east-1.elb.amazonaws.com/cgi-bin/myrna.pl]]
+	
+* Application: [[Clovr|http://clovr.org]]
+	* Type: AMI
+	* AMI ID: ami-59a34d30
+	* Notes: CloVR is a virtual applicance that integrates genomics tools by providing a set of push-button pipelines for applications in viral, prokaryotic, metagenomic and eukaryotic sequencing projects
+	
+* Application: [[BioPerl Max|http://fortinbras.us/bioperl-max/]]
+	* Type: AMI
+	* AMI ID: ami-1ad03273
+	* Notes: From Fortinbras
+	
+* Application: [[VIPDAC|http://github.com/mcwbbc/vipdac/]]
+	* Type: AMI
+	* AMI ID: ami-52f5123b
+	* Notes: From Simon Twigger et al at MCW
+
+* Application: [[Cloud BioLinux|http://www.cloudbiolinux.com/]] 
+	* Type: AMI
+	* AMI ID: ami-6953b200
+	* Notes: From JCVI and others.  Contains a variety of tools, including Celera Assembler, HMMer, EMBOSS, Jalview]]  Also see [[here|http://www.jcvi.org/cms/research/projects/jcvi-cloud-biolinux/overview/]]
+	
+* Application: [[DNAnexus|http://dnanexus.com]]
+	* Type: Commercial Service
+	* Notes: "DNAnexus  combines the scalability of the cloud with advanced sequence analysis and Web 2.0 technologies to provide a powerful, intuitive environment for next-generation DNA sequence analysis."
+
+*Note that AMI ID's might be out of date as new AMIs are released*
