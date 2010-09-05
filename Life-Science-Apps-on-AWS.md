@@ -1,5 +1,7 @@
 Here is a list of life science focussed applications that I know about that run on [[AWS|http://aws.amazon.com]] or [[Amazon Elastic MapReduce|http://aws.amazon.com/elasticmapreduce]].  Note that Elastic MapReduce apps can be run on a "roll it yourself" Hadoop cluster on EC2 as well
 
+*Feel free to fork this and send me pull requests.*
+
 * Application: [[Galaxy|http://bitbucket.org/galaxy/galaxy-central/wiki/cloud]]
  	* Type: AMI
 	* AMI ID: ami-9724c7fe & ami-1430d27
