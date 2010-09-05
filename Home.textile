@@ -1,5 +1,5 @@
 This Wiki accompanies my [[portal page|[[Example|http://example.com]]
 
-## Pages
+h2. Pages
 
 * [[Computing in the Cloud]]
