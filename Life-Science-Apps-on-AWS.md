@@ -48,6 +48,6 @@ Here is a list of life science focussed applications that I know about that run 
 * Application: [[DNAnexus|http://dnanexus.com]]
 	* Type: Commercial Service
 	* Notes: "DNAnexus  combines the scalability of the cloud with advanced sequence analysis and Web 2.0 technologies to provide a powerful, intuitive environment for next-generation DNA sequence analysis."
-	
+
 
 *Note that AMI ID's might be out of date as new AMIs are released*
