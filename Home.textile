@@ -1,6 +1,12 @@
 This Wiki accompanies my [[portal page|http://mndoci.github.com]]
 
-h2. Pages
+h2. Science & Computing
 
 * [[Computing in the Cloud]]
 * [[Life Science Apps on AWS]]
+
+h2. Music & Recording
+
+* [[Home recording setup]]
+* [[Ableton resources]]
+* [[Sound design resources]]
