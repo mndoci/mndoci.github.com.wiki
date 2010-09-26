@@ -34,6 +34,10 @@ In addition to factory libraries for Kontakt, Kore 2, Battery etc
 * Absynth Twilights (Kore)
 * [[Pure Tabla|http://www.zero-g.co.uk/index.cfm?articleid=392]]
 
+**Miscellaneous**
+
+* All finished music is uploaded to [[Soundcloud|http://soundcloud.com/dnm]]
+
 **Wishlist**
 
 * [[Kore 2 hardware|http://www.native-instruments.com/index.php?id=kore2&L=1]]
