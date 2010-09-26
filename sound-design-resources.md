@@ -1,0 +1,1 @@
+Resources for synthesis here, especially around Reaktor and perhaps (if I take the plunge) Max for Live
