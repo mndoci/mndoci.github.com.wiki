@@ -2,6 +2,11 @@ Here is a list of life science focussed applications that I know about that run 
 
 *Feel free to fork this and send me pull requests.*
 
+* Application: [[NCBI BLAST|http://blast.ncbi.nlm.nih.gov/Blast.cgi]]
+ 	* Type: AMI
+	* AMI ID: Updated daily
+	* Notes: Official NCBI Blast AMI. Daily snapshot of NCBI BLAST with current data.  Search for BLAST and choose the latest AMI from NCBI.
+
 * Application: [[Galaxy|http://bitbucket.org/galaxy/galaxy-central/wiki/cloud]]
  	* Type: AMI
 	* AMI ID: ami-9724c7fe & ami-1430d27
@@ -54,6 +59,10 @@ Here is a list of life science focussed applications that I know about that run 
 	* Type: Commercial Service
 	* Notes: "Spiral is a genetic analysis software platform that puts the power of cloud computing at the fingertips of any genetic researcher. Our platform focuses on solving the most computationally challenging analysis, whole genome analysis."
 	
+
+
+
+
 
 
 *Note that AMI ID's might be out of date as new AMIs are released*
