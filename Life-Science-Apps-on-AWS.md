@@ -4,7 +4,7 @@ Here is a list of life science focussed applications that I know about that run 
 
 * Application: [[NCBI BLAST|http://blast.ncbi.nlm.nih.gov/Blast.cgi]]
  	* Type: AMI
-	* AMI ID: Updated daily
+	* AMI ID: Updated often (sometimes daily)
 	* Notes: Official NCBI Blast AMI. Daily snapshot of NCBI BLAST with current data.  Search for BLAST and choose the latest AMI from NCBI.
 
 * Application: [[Galaxy|http://bitbucket.org/galaxy/galaxy-central/wiki/cloud]]
@@ -59,10 +59,9 @@ Here is a list of life science focussed applications that I know about that run 
 	* Type: Commercial Service
 	* Notes: "Spiral is a genetic analysis software platform that puts the power of cloud computing at the fingertips of any genetic researcher. Our platform focuses on solving the most computationally challenging analysis, whole genome analysis."
 	
-
-
-
-
+* Application: [[SeqCentral|http://seqcentral.com]]
+	* Type: Commercial Service
+	* Notes: "SeqCentral, LLC, aims to provide and harness the high-performance computational power of the cloud as a usable, collaborative, online service to all members of the computational genomics community."
 
 
 *Note that AMI ID's might be out of date as new AMIs are released*
