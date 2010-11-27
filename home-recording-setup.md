@@ -7,6 +7,7 @@ My current rig is powered of my 15" Core i5 MacBook pro
 **Software**
 
 * [[Ableton Live 8|http://www.ableton.com/live-8]]
+** [[Max for Live|http://www.ableton.com/maxforlive]]
 * [[Kore 2 software|http://www.native-instruments.com/#/en/products/producer/kore-2-software-edition/]]
 * [[Komplete 7|http://www.native-instruments.com/en/products/producer/komplete-7/]]
 * [[Alchemy|http://www.camelaudio.com/Alchemy.php]]
@@ -16,9 +17,10 @@ My current rig is powered of my 15" Core i5 MacBook pro
 
 **Controllers**
 
-* [[E-MU XBoard 25|http://www.emu.com/products/product.asp?category=532&subcategory=533&product=13556]]
-* [[Korg Nanokontrol|http://www.korgnano.com/]], inspired by [[this|http://createdigitalmusic.com/2009/08/18/nanokontrol-myr-for-ableton-live-free-powerful-control-for-live/]]
+* [[Alesis QS7|http://www.alesis.com/qs7]]
 * [[Novation Launchpad|http://www.novationmusic.com/launchpad/]]
+* [[Korg Nanokontrol|http://www.korgnano.com/]] for Live transport and mixing, inspired by [[this|http://createdigitalmusic.com/2009/08/18/nanokontrol-myr-for-ableton-live-free-powerful-control-for-live/]]
+* A second NanoKontrol to control synths
 
 **Other Hardware**
 
@@ -40,9 +42,7 @@ In addition to factory libraries for Kontakt, Kore 2, Battery etc
 
 **Wishlist**
 
-* [[Kore 2 hardware|http://www.native-instruments.com/index.php?id=kore2&L=1]]
-* [[Max|http://cycling74.com/products/maxmspjitter/]].  Really interested in this, especially because of [[Max for Live|http://www.ableton.com/maxforlive]]
-* Thinking about swapping out the XBoard for a larger keyboard controller, e.g. a [[Novation Nocturn 49|http://www.novationmusic.com/us/products/midi_controllers/nocturn_keyboard]]
 * Better audio interface, perhaps something from [[Apogee|http://www.apogeedigital.com/products/duet.php]]
+* A second Launchpad or an APC40 or APC20
 * 27" iMac
 
