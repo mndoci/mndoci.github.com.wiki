@@ -7,7 +7,7 @@ My current rig is powered of my 15" Core i5 MacBook pro
 **Software**
 
 * [[Ableton Live 8|http://www.ableton.com/live-8]]
-** [[Max for Live|http://www.ableton.com/maxforlive]]
+	* [[Max for Live|http://www.ableton.com/maxforlive]]
 * [[Kore 2 software|http://www.native-instruments.com/#/en/products/producer/kore-2-software-edition/]]
 * [[Komplete 7|http://www.native-instruments.com/en/products/producer/komplete-7/]]
 * [[Alchemy|http://www.camelaudio.com/Alchemy.php]]
