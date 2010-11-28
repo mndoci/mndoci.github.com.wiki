@@ -42,7 +42,9 @@ In addition to factory libraries for Kontakt, Kore 2, Battery etc
 
 **Wishlist**
 
-* Better audio interface, perhaps something from [[Apogee|http://www.apogeedigital.com/products/duet.php]]
+* Better audio interface, perhaps something from [[Apogee|http://www.apogeedigital.com/products/duet.php]] or the [[Motu Ultralite mk3|http://www.motu.com/products/motuaudio/ultralite-mk3]]
 * A second Launchpad or an APC40 or APC20
-* 27" iMac
+* Logic Express (or perhaps Logic Studio).  Need something for final multi-track mixing and mastering and also sample editing.  Wondering if I can do all of those with Logic and not requiring another control surface or something like that.
+* If I ever get a new master keyboard controller, something like the [[Yamaha MO8|http://www.yamahasynth.com/products/synthesizers/mo/]] is the leader in the clubhouse although the [[M-Audio Keystation Pro 88|http://www.m-audio.com/products/en_au/KeystationPro88.html]] is an option as well.
+* 27" iMac although I like having my studio with me
 
