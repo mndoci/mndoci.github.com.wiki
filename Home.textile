@@ -4,6 +4,7 @@ h2. Science & Computing
 
 * [[Computing in the Cloud]]
 * [[Life Science Apps on AWS]]
+* [[AWS-related Life Science publications]]
 
 h2. Music & Recording
 

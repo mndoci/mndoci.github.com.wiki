@@ -50,6 +50,11 @@ Here is a list of life science focussed applications that I know about that run 
 	* AMI ID: ami-aead58c7
 	* Notes: Bionimbus is a cloud-based system for managing, analyzing and sharing genomic data.  Comes from the Open Cloud Consortium
 	
+* Application: [[Superfamily|http://supfam.org/SUPERFAMILY/]]
+	* AMI
+	* AMI ID: [[Please see|http://supfam.org/SUPERFAMILY/downloads.html#AWS]]
+	* Notes: Free for academic and commercial use.  Need to register for a license first.
+	
 * Application: [[DNAnexus|http://dnanexus.com]]
 	* Type: Commercial Service
 	* Notes: "DNAnexus  combines the scalability of the cloud with advanced sequence analysis and Web 2.0 technologies to provide a powerful, intuitive environment for next-generation DNA sequence analysis."
