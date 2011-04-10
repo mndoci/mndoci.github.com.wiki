@@ -54,6 +54,11 @@ Here is a list of life science focussed applications that I know about that run 
 	* AMI
 	* AMI ID: [[Please see|http://supfam.org/SUPERFAMILY/downloads.html#AWS]]
 	* Notes: Free for academic and commercial use.  Need to register for a license first.
+
+* Application: [[Cloud-Coffee|http://www.tcoffee.org/homepage.html]]
+	* AMI
+	* AMI ID: AMIs described in the paper don't seem to work.  Contact authors
+	* Notes: [[Paper|http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2905555/]]
 	
 * Application: [[DNAnexus|http://dnanexus.com]]
 	* Type: Commercial Service

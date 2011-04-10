@@ -11,3 +11,4 @@ In addition to collecting a list of [[Life Science Apps on AWS]], I am also tryi
 * GE Ropella and CA Hunt, *BMC Syst Biol*, **4**:168 (2010): [[Cloud computing and validation of expandable in silico livers|http://www.biomedcentral.com/1752-0509/4/168]]
 * JT Dudley and AJ Butte, *Nature Biotechnology*, **28**:1181 (2010): [[In silico research in the era of cloud computing|http://www.nature.com/nbt/journal/v28/n11/full/nbt1110-1181.html]]
 * EE Schadt *et al*, *Nature Reviews Genetics*, **11**:647 (2010): [[Computational solutions to large-scale data management and analysis|http://www.nature.com/nrg/journal/v11/n9/full/nrg2857.html]]
+* Di Tommaso, P *et al*, *Bioinformatics*, **26**:1903 (2010): [[Cloud-Coffee: implementation of a parallel consistency-based multiple alignment algorithm in the T-Coffee package and its benchmarking on the Amazon Elastic-Cloud|http://bioinformatics.oxfordjournals.org/content/26/15/1903.long]]
