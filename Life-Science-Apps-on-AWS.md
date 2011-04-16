@@ -51,14 +51,19 @@ Here is a list of life science focussed applications that I know about that run 
 	* Notes: Bionimbus is a cloud-based system for managing, analyzing and sharing genomic data.  Comes from the Open Cloud Consortium
 	
 * Application: [[Superfamily|http://supfam.org/SUPERFAMILY/]]
-	* AMI
+	* Type: AMI
 	* AMI ID: [[Please see|http://supfam.org/SUPERFAMILY/downloads.html#AWS]]
 	* Notes: Free for academic and commercial use.  Need to register for a license first.
 
 * Application: [[Cloud-Coffee|http://www.tcoffee.org/homepage.html]]
-	* AMI
+	* Type: AMI
 	* AMI ID: AMIs described in the paper don't seem to work.  Contact authors
 	* Notes: [[Paper|http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2905555/]]
+
+* Application: [[BioNimbus AMI|hhttp://www.bionimbus.org/]]
+	* Type: AMI
+	* AMI ID: ami-aead58c7
+	* Notes: [[About Bionumbus|http://www.bionimbus.org/using-bionimbus/]].  The EC2 AMI has a lot of common peak calling pipelines
 	
 * Application: [[DNAnexus|http://dnanexus.com]]
 	* Type: Commercial Service
