@@ -13,3 +13,6 @@ In addition to collecting a list of [[Life Science Apps on AWS]], I am also tryi
 * EE Schadt *et al*, *Nature Reviews Genetics*, **11**:647 (2010): [[Computational solutions to large-scale data management and analysis|http://www.nature.com/nrg/journal/v11/n9/full/nrg2857.html]]
 * Di Tommaso, P *et al*, *Bioinformatics*, **26**:1903 (2010): [[Cloud-Coffee: implementation of a parallel consistency-based multiple alignment algorithm in the T-Coffee package and its benchmarking on the Amazon Elastic-Cloud|http://bioinformatics.oxfordjournals.org/content/26/15/1903.long]]
 * E Afgan *et al*,  *BMC Bioinformatics*, **11**:S4 (2010): [[Galaxy CloudMan: delivering cloud compute clusters|http://www.biomedcentral.com/1471-2105/11/S12/S4]]
+* T Nguyen *et al*, *BMC Research Notes*, **4**:171 (2011): [[CloudAligner: A fast and full-featured MapReduce based tool for sequence mapping|Nguyen, T., & al, E. (2011). CloudAligner: A fast and full-featured MapReduce based tool for sequence mapping. BMC Research Notes.]]
+
+

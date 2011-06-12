@@ -60,16 +60,19 @@ Here is a list of life science focussed applications that I know about that run 
 	* AMI ID: AMIs described in the paper don't seem to work.  Contact authors
 	* Notes: [[Paper|http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2905555/]]
 
-* Application: [[BioNimbus AMI|hhttp://www.bionimbus.org/]]
+* Application: [[BioNimbus AMI|http://www.bionimbus.org/]]
 	* Type: AMI
 	* AMI ID: ami-aead58c7
 	* Notes: [[About Bionumbus|http://www.bionimbus.org/using-bionimbus/]].  The EC2 AMI has a lot of common peak calling pipelines
-	
+
+* Application: [[CloudAligner|http://www.biomedcentral.com/1756-0500/4/171]]
+		* Type: Hadoop Application, Elastic MapReduce
+		* Notes: Similar to CloudBurst.  Application [[jarfile|http://www.biomedcentral.com/imedia/1314002783548898/supp1.jar]]
+		
 * Application: [[DNAnexus|http://dnanexus.com]]
 	* Type: Commercial Service
 	* Notes: "DNAnexus  combines the scalability of the cloud with advanced sequence analysis and Web 2.0 technologies to provide a powerful, intuitive environment for next-generation DNA sequence analysis."
 	
-
 * Application: [[Spiral Genetics|http://spiralgenetics.com]]
 	* Type: Commercial Service
 	* Notes: "Spiral is a genetic analysis software platform that puts the power of cloud computing at the fingertips of any genetic researcher. Our platform focuses on solving the most computationally challenging analysis, whole genome analysis."
