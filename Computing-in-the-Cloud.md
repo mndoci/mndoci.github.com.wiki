@@ -12,6 +12,7 @@ Here is a list of scientific/parallel/distributed computing frameworks and platf
 ## Commercial
 
 *  [[Amazon Elastic MapReduce|http://aws.amazon.com/emr]]: Amazon's service to manage and run Hadoop clusters.  Also supports Pig, Hive and Cascading.  Now supports EC2 cluster instances
+* [[StackIQ Rocks+|http://ec2-50-16-89-106.compute-1.amazonaws.com/wordpress/cloud-computing/ec2/]]: Rocks+ instances provide a push-button cloud-based cluster solution.  Users can automatically spin up multiple, interconnected servers able to run compute-intense applications, rather than attempting to connect instances by hand or with 3rd-party software add-ons.
 * [[CycleCloud|http://www.cyclecomputing.com/products/cyclecloud]]: CycleCloud takes the delays, configuration, administration, and sunken hardware costs out of Grid Computing allowing you to focus on running your jobs.  Supports Condor, Torque and Oracle Grid Engine
 * [[UniCloud|http://www.univaud.com/hpc/products/unicloud.php]]: With UniCloud, companies can form an elastic compute infrastructure or cloud environment that unifies provisioning, configuration and virtualization management with application configuration into a single RESTful web-services-based framework.  SGE based
 * [[Oracle Grid Engine|http://www.oracle.com/us/products/tools/oracle-grid-engine-075549.html]]: Oracle (formerly Sun) Grid Engine software is one of the most widely deployed distributed resource managers. SGE 6.2U5 supports multiple EC2 AMIs and also has native Hadoop support.  It's both free and commercial.
