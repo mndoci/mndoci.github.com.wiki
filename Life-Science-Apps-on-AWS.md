@@ -66,8 +66,12 @@ Here is a list of life science focussed applications that I know about that run 
 	* Notes: [[About Bionumbus|http://www.bionimbus.org/using-bionimbus/]].  The EC2 AMI has a lot of common peak calling pipelines
 
 * Application: [[CloudAligner|http://www.biomedcentral.com/1756-0500/4/171]]
-		* Type: Hadoop Application, Elastic MapReduce
-		* Notes: Similar to CloudBurst.  Application [[jarfile|http://www.biomedcentral.com/imedia/1314002783548898/supp1.jar]]
+	* Type: Hadoop Application, Elastic MapReduce
+	* Notes: Similar to CloudBurst.  Application [[jarfile|http://www.biomedcentral.com/imedia/1314002783548898/supp1.jar]]
+
+* Application: [[CRdata|http://www.crdata.org/]]
+	* Type: Open Source Service
+	* Notes: [[Source Code|https://github.com/seerdata/crdata]]' [[Paper|http://bioinformatics.oxfordjournals.org/content/early/2011/06/17/bioinformatics.btr364.abstract]]
 		
 * Application: [[DNAnexus|http://dnanexus.com]]
 	* Type: Commercial Service
