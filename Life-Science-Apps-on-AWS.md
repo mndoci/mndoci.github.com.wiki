@@ -71,7 +71,7 @@ Here is a list of life science focussed applications that I know about that run 
 
 * Application: [[CRdata|http://www.crdata.org/]]
 	* Type: Open Source Service
-	* Notes: [[Source Code|https://github.com/seerdata/crdata]]' [[Paper|http://bioinformatics.oxfordjournals.org/content/early/2011/06/17/bioinformatics.btr364.abstract]]
+	* Notes: [[Source Code|https://github.com/seerdata/crdata]], [[Paper|http://bioinformatics.oxfordjournals.org/content/early/2011/06/17/bioinformatics.btr364.abstract]]
 		
 * Application: [[DNAnexus|http://dnanexus.com]]
 	* Type: Commercial Service
