@@ -72,6 +72,11 @@ Here is a list of life science focussed applications that I know about that run 
 * Application: [[CRdata|http://www.crdata.org/]]
 	* Type: Open Source Service
 	* Notes: [[Source Code|https://github.com/seerdata/crdata]], [[Paper|http://bioinformatics.oxfordjournals.org/content/early/2011/06/17/bioinformatics.btr364.abstract]]
+	
+* Application: [[SeqWare|http://sourceforge.net/apps/mediawiki/seqware/index.php?title=Main_Page]]
+	* Type: AMI
+	* AMI ID: ami-f27a8d9b
+	* Notes: [[Using Seqware on EC2|http://sourceforge.net/apps/mediawiki/seqware/index.php?title=Using_SeqWare_on_EC2]].  Uses StarCluster to run on EC2.  There is also a [[paper|http://www.biomedcentral.com/1471-2105/11/S12/S2]] on the SeqWare query engine, which uses HBase.  SeqWare is supported by [[Nimbus Informatics|http://nimbusinformatics.com/]].
 		
 * Application: [[DNAnexus|http://dnanexus.com]]
 	* Type: Commercial Service
@@ -84,6 +89,16 @@ Here is a list of life science focussed applications that I know about that run 
 * Application: [[SeqCentral|http://seqcentral.com]]
 	* Type: Commercial Service
 	* Notes: "SeqCentral, LLC, aims to provide and harness the high-performance computational power of the cloud as a usable, collaborative, online service to all members of the computational genomics community."
+
+* Application: [[Nimbus Informatics|http://nimbusinformatics.com/]]
+	* Type: Commercial Service
+	* Notes: "Nimbus Informatics is an end-to-end solution for sequence data management and analysis on the cloud."
+
+* Application: [[Ion Flux|http://ionflux.com/]]
+	* Type: Commercial Service
+	* Notes: "The Ion Flux mission is to measure and catalog human genetic variation, assess its impact on human health, and transform the practice of medicine." Heavy users of Hadoop and work closely with the Ion Torrent system.
+	
+
 
 
 *Note that AMI ID's might be out of date as new AMIs are released*
