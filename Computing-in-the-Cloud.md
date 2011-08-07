@@ -7,7 +7,7 @@ Here is a list of scientific/parallel/distributed computing frameworks and platf
 * [[StarCluster|http://web.mit.edu/stardev/cluster/]]:StarCluster is a utility for creating and managing general purpose computing clusters hosted on Amazon's Elastic Compute Cloud (EC2). StarCluster minimizes the administrative overhead associated with obtaining, configuring, and managing a traditional computing cluster used in research labs or for general distributed computing applications.  There is a [[github repo|https://github.com/jtriley/StarCluster/]] as well
 * [[ec2mpi|http://github.com/mumrah/ec2mpi/]]: A command line interface for managing MPI clusters on Amazon EC2.
 * [[Apache Hadoop|http://wiki.apache.org/hadoop/AmazonEC2]]: The open source Hadoop distribution has native support for Amazon EC2
-* [[Disco|http://discoproject.org/doc/start/ec2setup.html]]:Disco is an open-source implementation of the Map-Reduce framework for distributed computing. As the original framework, Disco supports parallel computations over large data sets on unreliable cluster of computers.
+* [[Disco|http://discoproject.org/doc/faq.html#how-do-i-use-disco-on-amazon-ec2]]:Disco is an open-source implementation of the Map-Reduce framework for distributed computing. Disco supports parallel computations over large data sets on unreliable cluster of computers.
 
 ## Commercial
 
