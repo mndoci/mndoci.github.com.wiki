@@ -45,11 +45,6 @@ Here is a list of life science focussed applications that I know about that run 
 	* AMI ID: ami-6953b200
 	* Notes: From JCVI and others.  Contains a variety of tools, including Celera Assembler, HMMer, EMBOSS, Jalview]]  Also see [[here|http://www.jcvi.org/cms/research/projects/jcvi-cloud-biolinux/overview/]]
 	
-* Application: [[Bionimbus|http://www.bionimbus.org/bionimbus-machine-images/]]
-	* Type: AMI
-	* AMI ID: ami-aead58c7
-	* Notes: Bionimbus is a cloud-based system for managing, analyzing and sharing genomic data.  Comes from the Open Cloud Consortium
-	
 * Application: [[Superfamily|http://supfam.org/SUPERFAMILY/]]
 	* Type: AMI
 	* AMI ID: [[Please see|http://supfam.org/SUPERFAMILY/downloads.html#AWS]]
