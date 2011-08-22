@@ -8,6 +8,7 @@ Here is a list of scientific/parallel/distributed computing frameworks and platf
 * [[ec2mpi|http://github.com/mumrah/ec2mpi/]]: A command line interface for managing MPI clusters on Amazon EC2.
 * [[Apache Hadoop|http://wiki.apache.org/hadoop/AmazonEC2]]: The open source Hadoop distribution has native support for Amazon EC2
 * [[Disco|http://discoproject.org/doc/faq.html#how-do-i-use-disco-on-amazon-ec2]]:Disco is an open-source implementation of the Map-Reduce framework for distributed computing. Disco supports parallel computations over large data sets on unreliable cluster of computers.
+* [[CloudFlu|http://sourceforge.net/apps/mediawiki/cloudflu/index.php?title=Main_Page]]: The CloudFlu library aims to overcome the entrance barrier for high performance parallel computing and make the real-world case analysis available for engineers, specifically for the CFD application, OpenFOAM.
 
 ## Commercial
 
