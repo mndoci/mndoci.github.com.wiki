@@ -16,5 +16,6 @@ In addition to collecting a list of [[Life Science Apps on AWS]], I am also tryi
 * MG Reese *et al*, *Genome Biology*, **11**:8 (2010): [[A standard variation file format for human genome sequences|http://genomebiology.com/content/11/8/R88]]
 * T Nguyen *et al*, *BMC Research Notes*, **4**:171 (2011): [[CloudAligner: A fast and full-featured MapReduce based tool for sequence mapping|http://www.ncbi.nlm.nih.gov/pubmed/21645377]]
 * H Bolouri *et al*, *Bioinformatics*, Advance Access (2011): [[Menu-driven cloud computing & resource-sharing for R and Bioconductor|http://bioinformatics.oxfordjournals.org/content/early/2011/06/17/bioinformatics.btr364.abstract]]
+* V Fusaro *et al*, *PLoS Comput Biol*, **7**:e1002147 (2011) [[Biomedical Cloud Computing With Amazon Web Services|http://www.ploscompbiol.org/article/info:doi%2F10.1371%2Fjournal.pcbi.1002147]] 
 
 
