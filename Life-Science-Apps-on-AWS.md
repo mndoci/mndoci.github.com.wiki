@@ -92,8 +92,6 @@ Here is a list of life science focussed applications that I know about that run 
 * Application: [[Ion Flux|http://ionflux.com/]]
 	* Type: Commercial Service
 	* Notes: "The Ion Flux mission is to measure and catalog human genetic variation, assess its impact on human health, and transform the practice of medicine." Heavy users of Hadoop and work closely with the Ion Torrent system.
-	
-
 
 
 *Note that AMI ID's might be out of date as new AMIs are released*
