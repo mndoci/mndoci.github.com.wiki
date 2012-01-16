@@ -7,7 +7,11 @@ I have a new found interest in photography.  My wife and I are very interested i
 * [[Tamron AF 28-75mm f/2.8|http://amzn.com/B0000A1G05]]
 * [[Sigma 10-20mm f/4-5.6|http://amzn.com/B0007U00X0]]
 
-## Other gear
+## Other Gear
 
 * [[Dolica AX620B100 62-Inch Proline Tripod|http://amzn.com/B001D60LG8]]
 * [[Tiffen 52mm Photo Essentials Filter Kit|http://amzn.com/B00004ZCKX]]
+
+## Wish List
+
+[[On Amazon|http://amzn.com/w/1SLMQYBJJC5AY]]
