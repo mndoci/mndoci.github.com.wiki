@@ -1,0 +1,13 @@
+I have a new found interest in photography.  My wife and I are very interested in taking pictures of nature, buildings, cities, landscapes and wildlife
+
+## Camera and Lenses
+
+* [[Canon Rebel XSi (450D)|http://amzn.com/B0012Y88QQ]]
+* [[Canon EF 50mm f/1.8 II|http://amzn.com/B00007E7JU]]
+* [[Tamron AF 28-75mm f/2.8|http://amzn.com/B0000A1G05]]
+* [[Sigma 10-20mm f/4-5.6|http://amzn.com/B0007U00X0]]
+
+## Other gear
+
+* [[Dolica AX620B100 62-Inch Proline Tripod|http://amzn.com/B001D60LG8]]
+* [[Tiffen 52mm Photo Essentials Filter Kit|http://amzn.com/B00004ZCKX]]
