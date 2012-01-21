@@ -21,4 +21,4 @@ I have a new found interest in photography.  My wife and I are very interested i
 [[On Amazon|http://amzn.com/w/1SLMQYBJJC5AY]]
 
 
-_Note that some links on this page have Amazon Affiliate IDs _
+*Note that some links on this page have Amazon Affiliate IDs*
