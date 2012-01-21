@@ -2,18 +2,18 @@ I have a new found interest in photography.  My wife and I are very interested i
 
 ## Camera
 
-* [[Canon Rebel XSi (450D)|http://amzn.com/B0012Y88QQ]]
+* [[Canon Rebel XSi (450D)|http://www.amazon.com/gp/product/B0012YA85A/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0012YA85A]]
 
 ## Lenses
 
-* [[Canon EF 50mm f/1.8 II|http://amzn.com/B00007E7JU]]
-* [[Tamron AF 28-75mm f/2.8|http://amzn.com/B0000A1G05]]
+* [[Canon EF 50mm f/1.8 II|http://www.amazon.com/gp/product/B00007E7JU/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00007E7JU]]
+* [[Tamron AF 28-75mm f/2.8|http://www.amazon.com/gp/product/B0000A1G05/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000A1G05]]
 * [[Sigma 10-20mm f/4-5.6|http://amzn.com/B0007U00X0]]
 
 ## Other Gear
 
-* [[Canon Speedlite 430EX II Flash|http://amzn.com/B001CCAISE]]
-* [[Dolica AX620B100 62-Inch Proline Tripod|http://amzn.com/B001D60LG8]]
+* [[Canon Speedlite 430EX II Flash|http://www.amazon.com/gp/product/B001CCAISE/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001CCAISE"]]
+* [[Dolica AX620B100 62-Inch Proline Tripod|http://http://www.amazon.com/gp/product/B001D60LG8/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001D60LG8]]
 * [[Tiffen 52mm Photo Essentials Filter Kit|http://amzn.com/B00004ZCKX]]
 
 ## Wish List
