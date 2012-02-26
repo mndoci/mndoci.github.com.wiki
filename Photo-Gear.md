@@ -2,6 +2,7 @@ I have a new found interest in photography.  My wife and I are very interested i
 
 ## Camera
 
+* [[Canon EOS 7D|http://www.amazon.com/gp/product/B002NEGTTW/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B002NEGTTW]]
 * [[Canon Rebel XSi (450D)|http://www.amazon.com/gp/product/B0012YA85A/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0012YA85A]]
 
 ## Lenses
