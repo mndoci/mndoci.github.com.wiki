@@ -17,11 +17,14 @@ I have a new found interest in photography.  My wife and I are very interested i
 
 * [[Canon Speedlite 430EX II Flash|http://www.amazon.com/gp/product/B001CCAISE/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001CCAISE"]]
 * [[Dolica AX620B100 62-Inch Proline Tripod|http://http://www.amazon.com/gp/product/B001D60LG8/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001D60LG8]]
-* [[Tiffen 52mm Photo Essentials Filter Kit|http://amzn.com/B00004ZCKX]]
+* [[Manfrotto 498RC2|http://www.amazon.com/gp/product/B002UOCWUK/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B002UOCWUK]] ball head
+* Bunch of filters (52mm and 77mm)
 
 ## Wish List
 
 [[On Amazon|http://amzn.com/w/1SLMQYBJJC5AY]]
+
+Current high 
 
 
 *Note that some links on this page have Amazon Affiliate IDs*
