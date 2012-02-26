@@ -8,7 +8,7 @@ Here is a list of scientific/parallel/distributed computing frameworks and platf
 * [[Galaxy Cloudman|http://usecloudman.org/]]: Create a vanilla SGE environment or a complete bioinformatics analysis environment using Galaxy.
 * [[ec2cluster|http://github.com/mndoci/ec2cluster]]: Rails REST web service and dashboard UI for launching MPI clusters on Amazon EC2 and running user submitted jobs
 * [[ec2mpi|http://github.com/mumrah/ec2mpi/]]: A command line interface for managing MPI clusters on Amazon EC2.
-* [[cluster-chef|https://github.com/infochimps/cluster_chef/]]: Cloud ready Chef recipes for Hadoop, Cassandra, HBase, Elasticsearch and more from Infochimps
+* [[Ironfan|https://github.com/infochimps-labs/ironfan]] (was [[cluster-chef|https://github.com/infochimps/cluster_chef/]]): Ironfan, the foundation of The Infochimps Platform, is an expressive toolset for constructing scalable, resilient architectures.
 * [[Disco|http://discoproject.org/doc/faq.html#how-do-i-use-disco-on-amazon-ec2]]:Disco is an open-source implementation of the Map-Reduce framework for distributed computing. Disco supports parallel computations over large data sets on unreliable cluster of computers.
 
 ## Commercial
