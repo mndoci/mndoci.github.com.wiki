@@ -11,14 +11,17 @@ I have a new found interest in photography.  My wife and I are very interested i
 * [[Tamron AF 28-75mm f/2.8|http://www.amazon.com/gp/product/B0000A1G05/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000A1G05]]
 * [[Canon EF 70-200 F/4 L IS USM|http://www.amazon.com/gp/product/B000I1X3W8/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000I1X3W8]]
 * [[Canon EF 50mm f/1.8 II|http://www.amazon.com/gp/product/B00007E7JU/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00007E7JU]]
+* [[Kenko 1.4x PRO 300|http://www.amazon.com/gp/product/B002C6QC3E/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B002C6QC3E]]
 
 
 ## Other Gear
 
 * [[Canon Speedlite 430EX II Flash|http://www.amazon.com/gp/product/B001CCAISE/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001CCAISE"]]
 * [[Dolica AX620B100 62-Inch Proline Tripod|http://http://www.amazon.com/gp/product/B001D60LG8/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001D60LG8]]
-* [[Manfrotto 498RC2|http://www.amazon.com/gp/product/B002UOCWUK/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B002UOCWUK]] ball head
-* Bunch of filters (52mm and 77mm)
+* [[Manfrotto 498RC2 ball head|http://www.amazon.com/gp/product/B002UOCWUK/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B002UOCWUK]]
+* [[Tiffen 52mm photo essentials filter kit|http://www.amazon.com/gp/product/B00004ZCKX/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00004ZCKX]]
+* [[B+W 67mm Clear UV Haze|http://www.amazon.com/gp/product/B0000BZL8H/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000BZL8H]]
+* [[Tiffen 67mm UV protection filter|http://www.amazon.com/gp/product/B00004ZCJK/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00004ZCJK]]
 
 ## Wish List
 
