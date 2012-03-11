@@ -23,7 +23,7 @@ I have a new found interest in photography.  My wife and I are very interested i
 * [[B+W 67mm Clear UV Haze|http://www.amazon.com/gp/product/B0000BZL8H/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000BZL8H]]
 
 
-### Deprecated gear
+## Deprecated gear
 
 Gear that is either packed away or set to be sold
 
