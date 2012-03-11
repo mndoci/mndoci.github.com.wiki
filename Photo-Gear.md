@@ -20,9 +20,17 @@ I have a new found interest in photography.  My wife and I are very interested i
 * [[Canon Speedlite 430EX II Flash|http://www.amazon.com/gp/product/B001CCAISE/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001CCAISE"]]
 * [[Dolica AX620B100 62-Inch Proline Tripod|http://http://www.amazon.com/gp/product/B001D60LG8/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001D60LG8]]
 * [[Manfrotto 498RC2 ball head|http://www.amazon.com/gp/product/B002UOCWUK/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B002UOCWUK]]
-* [[Tiffen 52mm photo essentials filter kit|http://www.amazon.com/gp/product/B00004ZCKX/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00004ZCKX]]
 * [[B+W 67mm Clear UV Haze|http://www.amazon.com/gp/product/B0000BZL8H/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000BZL8H]]
+
+
+### Deprecated gear
+
+Gear that is either packed away or set to be sold
+
 * [[Tiffen 67mm UV protection filter|http://www.amazon.com/gp/product/B00004ZCJK/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00004ZCJK]]
+* [[Tiffen 52mm photo essentials filter kit|http://www.amazon.com/gp/product/B00004ZCKX/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00004ZCKX]]
+
+
 
 ## Wish List
 
