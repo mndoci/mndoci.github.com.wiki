@@ -9,7 +9,6 @@ I have a new found interest in photography.  My wife and I are very interested i
 
 * [[Sigma 10-20mm F/4-5.6|http://amzn.com/B0007U00X0]]
 * [[Canon EF-S 17-55mm F/2.8 IS USM|http://www.amazon.com/gp/product/B000EW8074/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000EW8074]]
-* [[Tamron AF 28-75mm F/2.8|http://www.amazon.com/gp/product/B0000A1G05/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000A1G05]]
 * [[Canon EF 70-200 F/4 L IS USM|http://www.amazon.com/gp/product/B000I1X3W8/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000I1X3W8]]
 * [[Canon EF 50mm f/1.8 II|http://www.amazon.com/gp/product/B00007E7JU/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00007E7JU]]
 * [[Kenko 1.4x PRO 300|http://www.amazon.com/gp/product/B002C6QC3E/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B002C6QC3E]]
@@ -21,6 +20,7 @@ I have a new found interest in photography.  My wife and I are very interested i
 * [[Dolica AX620B100 62-Inch Proline Tripod|http://http://www.amazon.com/gp/product/B001D60LG8/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001D60LG8]]
 * [[Manfrotto 498RC2 ball head|http://www.amazon.com/gp/product/B002UOCWUK/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B002UOCWUK]]
 * [[B+W 67mm Clear UV Haze|http://www.amazon.com/gp/product/B0000BZL8H/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000BZL8H]] (on the 70-200)
+* [[Hoya 77mm UV(0) Super Multi Coated|http://www.amazon.com/gp/product/B00009R9EQ/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000BZL8H]] (on the 17-55)
 
 ## Deprecated gear
 
@@ -28,7 +28,8 @@ Gear that is either packed away or set to be sold
 
 * [[Tiffen 67mm UV protection filter|http://www.amazon.com/gp/product/B00004ZCJK/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00004ZCJK]]
 * [[Tiffen 52mm photo essentials filter kit|http://www.amazon.com/gp/product/B00004ZCKX/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00004ZCKX]]
-
+* [[Tamron AF 28-75mm F/2.8|http://www.amazon.com/gp/product/B0000A1G05/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000A1G05]]
+* [[Sigma 10-20mm f/4-5.6 EX DC HSM|http://www.amazon.com/gp/product/B0007U00X0/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000A1G05]]
 
 
 ## Wish List
