@@ -29,8 +29,6 @@ Gear that is either packed away or set to be sold
 * [[Tiffen 67mm UV protection filter|http://www.amazon.com/gp/product/B00004ZCJK/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00004ZCJK]]
 * [[Tiffen 52mm photo essentials filter kit|http://www.amazon.com/gp/product/B00004ZCKX/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00004ZCKX]]
 * [[Tamron AF 28-75mm F/2.8|http://www.amazon.com/gp/product/B0000A1G05/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000A1G05]]
-* [[Sigma 10-20mm f/4-5.6 EX DC HSM|http://www.amazon.com/gp/product/B0007U00X0/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000A1G05]]
-
 
 ## Wish List
 
