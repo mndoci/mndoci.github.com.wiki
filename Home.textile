@@ -14,7 +14,4 @@ h2. Music & Recording
 
 h2. Photography
 
-* "Flickr":http://www.flickr.com/photos/mndoci/collections/ - This is where I post all pictures
-* "Smugmug":http://mndoci.smugmug.com - My photo site
-* "500px":http://500px.com/mndoci - The best of the best 
 * [[Photo Gear]]
