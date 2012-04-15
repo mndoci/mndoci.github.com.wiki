@@ -18,6 +18,7 @@ I have a new found interest in photography.  My wife and I are very interested i
 ## Other Gear
 
 * [[Canon Speedlite 430EX II Flash|http://www.amazon.com/gp/product/B001CCAISE/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001CCAISE"]]
+* Pocket Wizard [[Mini TT1 Transmitter|http://amzn.com/B001TAPOQ0]] and [[FlexTT5 Tranceiver|http://amzn.com/B001TANZ0W]]
 * [[Dolica AX620B100 62-Inch Proline Tripod|http://http://www.amazon.com/gp/product/B001D60LG8/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001D60LG8]]
 * [[Manfrotto 498RC2 ball head|http://www.amazon.com/gp/product/B002UOCWUK/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B002UOCWUK]]
 * [[B+W 67mm Clear UV Haze|http://www.amazon.com/gp/product/B0000BZL8H/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000BZL8H]] (on the 70-200)
