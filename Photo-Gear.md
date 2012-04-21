@@ -22,8 +22,9 @@ I have a new found interest in photography.  My wife and I are very interested i
 * [[Dolica AX620B100 62-Inch Proline Tripod|http://http://www.amazon.com/gp/product/B001D60LG8/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001D60LG8]]
 * [[Manfrotto 498RC2 ball head|http://www.amazon.com/gp/product/B002UOCWUK/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B002UOCWUK]]
 * [[F-Stop Tilopa BC|http://fstopgear.com/en/product/mountain/tilopa-bc]] with Shallow Small, Medium, and Large [[ICU|http://fstopgear.com/en/product/mountain/icu]]
-* [[B+W 67mm Clear UV Haze|http://www.amazon.com/gp/product/B0000BZL8H/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000BZL8H]] (on the 70-200)
-* [[Hoya 77mm UV(0) Super Multi Coated|http://www.amazon.com/gp/product/B00009R9EQ/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000BZL8H]] (on the 17-55)
+* [[B+W 67mm Clear UV Haze filter|http://www.amazon.com/gp/product/B0000BZL8H/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000BZL8H]] (on the 70-200)
+* [[Hoya 77mm UV(0) Super Multi Coated filter|http://www.amazon.com/gp/product/B00009R9EQ/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000BZL8H]] (on the 17-55)
+* [[Hoya 77mm UV(0) MC filter|http://amzn.com/B000BH5OW6]]
 
 ## Deprecated gear
 
