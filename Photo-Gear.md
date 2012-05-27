@@ -7,7 +7,7 @@ I have a new found interest in photography.  My wife and I are very interested i
 
 ## Lenses
 
-* [[Sigma 10-20mm F/4-5.6|http://amzn.com/B0007U00X0]]
+* [[Sigma 10-20mm F/4-5.6|http://amzn.com/B0007U00X0]].  Don't use this much.
 * [[Canon EF-S 17-55mm F/2.8 IS USM|http://www.amazon.com/gp/product/B000EW8074/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000EW8074]]
 * [[Canon EF 70-200 F/4 L IS USM|http://www.amazon.com/gp/product/B000I1X3W8/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000I1X3W8]]
 * [[Canon EF 100-400 L F/4.5-5.6 L IS USM|http://www.bhphotovideo.com/c/product/162616-USA/Canon_2577A002AA_100_400mm_f_4_5_5_6L_IS_USM.html]]
