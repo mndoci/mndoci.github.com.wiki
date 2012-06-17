@@ -51,7 +51,4 @@ Gear that is either packed away or set to be sold
 
 [[On Amazon|http://amzn.com/w/1SLMQYBJJC5AY]]
 
-Current high priority items include replacing the Sigma and Tamron with a single wide walk about lens like the Canon EF-S 17-55mm, and a telephoto for birding
-
-
 *Note that some links on this page have Amazon Affiliate IDs*
