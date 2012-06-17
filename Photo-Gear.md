@@ -9,9 +9,10 @@ I have a new found interest in photography.  My wife and I are very interested i
 
 * [[Sigma 10-20mm F/4-5.6|http://amzn.com/B0007U00X0]].  Don't use this much.
 * [[Canon EF-S 17-55mm F/2.8 IS USM|http://www.amazon.com/gp/product/B000EW8074/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000EW8074]]
+* [[Canon 40mm EF f/2.8 STM Lens|http://www.amazon.com/gp/product/B00894YP00/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00894YP00]] - _Ordered._
+* [[Canon EF 50mm f/1.8 II|http://www.amazon.com/gp/product/B00007E7JU/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00007E7JU]]
 * [[Canon EF 70-200 F/4 L IS USM|http://www.amazon.com/gp/product/B000I1X3W8/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000I1X3W8]]
 * [[Canon EF 100-400 L F/4.5-5.6 L IS USM|http://www.bhphotovideo.com/c/product/162616-USA/Canon_2577A002AA_100_400mm_f_4_5_5_6L_IS_USM.html]]
-* [[Canon EF 50mm f/1.8 II|http://www.amazon.com/gp/product/B00007E7JU/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00007E7JU]]
 * [[Canon EF 100mm f/2.8 Macro USM|http://amzn.com/B00004XOM3]]
 * [[Kenko 1.4x PRO 300|http://www.amazon.com/gp/product/B002C6QC3E/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B002C6QC3E]]
 
@@ -22,7 +23,7 @@ I have a new found interest in photography.  My wife and I are very interested i
     * [[Canon Speedlite 430EX II Flash|http://www.amazon.com/gp/product/B001CCAISE/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001CCAISE"]]
     * [[Canon Speedlite 580EX II Flash|http://amzn.com/B000NP3DJW]]
     * Pocket Wizard [[Mini TT1 Transmitter|http://amzn.com/B001TAPOQ0]] and [[FlexTT5 Tranceiver|http://amzn.com/B001TANZ0W]]
-* [[Manfrotto 055CX3 Tripod|http://amzn.com/B001GIPR5I]]
+* [[Manfrotto 055CX3 Tripod|http://www.amazon.com/gp/product/B001GIPR5S/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B001GIPR5S]]
     * [[Manfrotto 498RC2 ball head|http://www.amazon.com/gp/product/B002UOCWUK/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B002UOCWUK]]
 * [[Manfrotto 680B Monopod|http://amzn.com/B00009R6GE]]
     * [[Manfrotto 234 Monopod Tilt Head|http://amzn.com/B001A1POL8]]
