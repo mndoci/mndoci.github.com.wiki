@@ -2,6 +2,8 @@ Here is a list of life science focussed applications that I know about that run 
 
 *Feel free to fork this and send me pull requests.*
 
+*Note that AMI ID's might be out of date as new AMIs are released*
+
 * Application: [[NCBI BLAST|http://blast.ncbi.nlm.nih.gov/Blast.cgi]]
  	* Type: AMI
 	* AMI ID: Updated often (sometimes daily)
@@ -10,7 +12,12 @@ Here is a list of life science focussed applications that I know about that run 
 * Application: [[Galaxy|http://bitbucket.org/galaxy/galaxy-central/wiki/cloud]]
  	* Type: AMI
 	* AMI ID: ami-9724c7fe & ami-1430d27
-	* Notes: One stop shop for sequence analysis from Anton Nekurotenko at Penn State and James Taylor from Emory.  Also take a look at http://usegalaxy.org/cloud
+	* Notes: One stop shop for sequence analysis from Anton Nekurotenko at Penn State and James Taylor from Emory.  Also take a look at http://usegalaxy.org/cloud.  [[CloudMan|http://usecloudman.org/]] is a manager of cloud resources that works with Galaxy.  [[BioCloudCentral|https://biocloudcentral.herokuapp.com/launch]] makes it easy to use Galaxy, CloudMan and Cloud BioLinux together.
+
+* Application: [[Cloud BioLinux|http://www.cloudbiolinux.com/]] 
+	* Type: AMI
+	* AMI ID: ami-6953b200
+	* Notes: From JCVI and others.  Contains a variety of tools, including Celera Assembler, HMMer, EMBOSS, Jalview]]  Also see [[here|http://www.jcvi.org/cms/research/projects/jcvi-cloud-biolinux/overview/]]
 
 * Application: [[Crossbow|http://bowtie-bio.sourceforge.net/crossbow/index.shtml]]
 	* Type: AMI, Elastic MapReduce
@@ -39,11 +46,6 @@ Here is a list of life science focussed applications that I know about that run 
 	* Type: AMI
 	* AMI ID: ami-52f5123b
 	* Notes: From Simon Twigger et al at MCW
-
-* Application: [[Cloud BioLinux|http://www.cloudbiolinux.com/]] 
-	* Type: AMI
-	* AMI ID: ami-6953b200
-	* Notes: From JCVI and others.  Contains a variety of tools, including Celera Assembler, HMMer, EMBOSS, Jalview]]  Also see [[here|http://www.jcvi.org/cms/research/projects/jcvi-cloud-biolinux/overview/]]
 	
 * Application: [[Superfamily|http://supfam.org/SUPERFAMILY/]]
 	* Type: AMI
@@ -60,18 +62,35 @@ Here is a list of life science focussed applications that I know about that run 
 	* AMI ID: ami-aead58c7
 	* Notes: [[About Bionumbus|http://www.bionimbus.org/using-bionimbus/]].  The EC2 AMI has a lot of common peak calling pipelines
 
+* Application: [[GMOD|http://gmod.org/wiki/Cloud]]
+	* Type: AMI
+	* AMI ID: ami-4b599222
+	* Notes: There is a [[demo version|http://cloud.gmod.org/]] as well
+
 * Application: [[CloudAligner|http://www.biomedcentral.com/1756-0500/4/171]]
 	* Type: Hadoop Application, Elastic MapReduce
 	* Notes: Similar to CloudBurst.  Application [[jarfile|http://www.biomedcentral.com/imedia/1314002783548898/supp1.jar]]
 
 * Application: [[CRdata|http://www.crdata.org/]]
 	* Type: Open Source Service
-	* Notes: [[Source Code|https://github.com/seerdata/crdata]], [[Paper|http://bioinformatics.oxfordjournals.org/content/early/2011/06/17/bioinformatics.btr364.abstract]]
+	* Notes: [[Source Code|https://github.com/seerdata/crdata]], [[Paper|http://bioinformatics.oxfordjournals.org/content/early/2011/06/17/bioinformatics.btr364.abstract]].  *CRData is currently down.*
 	
 * Application: [[SeqWare|http://sourceforge.net/apps/mediawiki/seqware/index.php?title=Main_Page]]
 	* Type: AMI
 	* AMI ID: ami-f27a8d9b
 	* Notes: [[Using Seqware on EC2|http://sourceforge.net/apps/mediawiki/seqware/index.php?title=Using_SeqWare_on_EC2]].  Uses StarCluster to run on EC2.  There is also a [[paper|http://www.biomedcentral.com/1471-2105/11/S12/S2]] on the SeqWare query engine, which uses HBase.  SeqWare is supported by [[Nimbus Informatics|http://nimbusinformatics.com/]].
+
+* Application: [[Blend|http://blend.readthedocs.org/en/latest/index.html]]
+	* Type: Open Source Library
+	* Notes: Blend is a Python (2.6 or higher) library for interacting with BioCloudCentral.org, CloudMan, and Galaxy‘s API. Conceptually, it makes it possible to script and automate the process of cloud infrastrucutre provisioning and scaling, as well as running of analyses within Galaxy.
+
+* Application: [[GenomeSpace|http://genomespace.org]]
+	* Type: Open Source Service
+	* Notes: GenomeSpace allows you to store your data files in the Amazon cloud and provides necessary file format transformations whenever you select an analysis or visualization within one of the tools.
+
+* Application: [[Sage Synapse|https://synapse.sagebase.org/]]
+	* Type: Open Source Service
+	* Notes: Synapse is a collaborative compute space that allows scientists to share and analyze data together.
 		
 * Application: [[DNAnexus|http://dnanexus.com]]
 	* Type: Commercial Service

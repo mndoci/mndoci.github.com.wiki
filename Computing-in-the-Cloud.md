@@ -5,11 +5,12 @@ Here is a list of scientific/parallel/distributed computing frameworks and platf
 * [[StarCluster|http://web.mit.edu/stardev/cluster/]]:StarCluster is a utility for creating and managing general purpose computing clusters hosted on Amazon's Elastic Compute Cloud (EC2). StarCluster minimizes the administrative overhead associated with obtaining, configuring, and managing a traditional computing cluster used in research labs or for general distributed computing applications.  There is a [[github repo|https://github.com/jtriley/StarCluster/]] as well.  *I use StarCluster*
 * [[CloudFlu|http://sourceforge.net/apps/mediawiki/cloudflu/index.php?title=Main_Page]]: The CloudFlu library aims to overcome the entrance barrier for high performance parallel computing and make the real-world case analysis available for engineers, specifically for the CFD application, OpenFOAM.
 * [[cloud-crowd|http://wiki.github.com/documentcloud/cloud-crowd/]]:CloudCrowd is intended to make distributed processing easy for Ruby programmers.
-* [[Galaxy Cloudman|http://usecloudman.org/]]: Create a vanilla SGE environment or a complete bioinformatics analysis environment using Galaxy.
+* [[Galaxy Cloudman|http://usecloudman.org/]]: Create a vanilla SGE environment or a complete bioinformatics analysis environment using Galaxy. [[BioCloudCentral|https://biocloudcentral.herokuapp.com/launch]] makes it easy to use Galaxy, CloudMan and Cloud BioLinux together.
 * [[ec2cluster|http://github.com/mndoci/ec2cluster]]: Rails REST web service and dashboard UI for launching MPI clusters on Amazon EC2 and running user submitted jobs
 * [[ec2mpi|http://github.com/mumrah/ec2mpi/]]: A command line interface for managing MPI clusters on Amazon EC2.
 * [[cluster-chef|https://github.com/infochimps/cluster_chef/]]: Cloud ready Chef recipes for Hadoop, Cassandra, HBase, Elasticsearch and more from Infochimps
 * [[Disco|http://discoproject.org/doc/faq.html#how-do-i-use-disco-on-amazon-ec2]]:Disco is an open-source implementation of the Map-Reduce framework for distributed computing. Disco supports parallel computations over large data sets on unreliable cluster of computers.
+* [[CloudGene|http://cloudgene.uibk.ac.at/]]: CloudGene is an open-source platform to improve the usability of MapReduce programs by providing a graphical user interface for the execution, the import and export of data and the reproducibility of workflows on in-house and rented clusters, i.e. in the cloud.
 
 ## Commercial
 
