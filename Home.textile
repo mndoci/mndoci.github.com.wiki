@@ -11,3 +11,7 @@ h2. Music & Recording
 * [[Home recording setup]]
 * [[Ableton resources]]
 * [[Sound design resources]]
+
+h2. Photography
+
+* [[Photo Gear]]

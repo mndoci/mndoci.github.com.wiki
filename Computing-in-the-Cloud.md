@@ -8,7 +8,7 @@ Here is a list of scientific/parallel/distributed computing frameworks and platf
 * [[Galaxy Cloudman|http://usecloudman.org/]]: Create a vanilla SGE environment or a complete bioinformatics analysis environment using Galaxy. [[BioCloudCentral|https://biocloudcentral.herokuapp.com/launch]] makes it easy to use Galaxy, CloudMan and Cloud BioLinux together.
 * [[ec2cluster|http://github.com/mndoci/ec2cluster]]: Rails REST web service and dashboard UI for launching MPI clusters on Amazon EC2 and running user submitted jobs
 * [[ec2mpi|http://github.com/mumrah/ec2mpi/]]: A command line interface for managing MPI clusters on Amazon EC2.
-* [[cluster-chef|https://github.com/infochimps/cluster_chef/]]: Cloud ready Chef recipes for Hadoop, Cassandra, HBase, Elasticsearch and more from Infochimps
+* [[Ironfan|https://github.com/infochimps-labs/ironfan]] (was [[cluster-chef|https://github.com/infochimps/cluster_chef/]]): Ironfan, the foundation of The Infochimps Platform, is an expressive toolset for constructing scalable, resilient architectures.
 * [[Disco|http://discoproject.org/doc/faq.html#how-do-i-use-disco-on-amazon-ec2]]:Disco is an open-source implementation of the Map-Reduce framework for distributed computing. Disco supports parallel computations over large data sets on unreliable cluster of computers.
 * [[CloudGene|http://cloudgene.uibk.ac.at/]]: CloudGene is an open-source platform to improve the usability of MapReduce programs by providing a graphical user interface for the execution, the import and export of data and the reproducibility of workflows on in-house and rented clusters, i.e. in the cloud.
 
@@ -21,5 +21,5 @@ Here is a list of scientific/parallel/distributed computing frameworks and platf
 * [[UniCloud|http://www.univaud.com/hpc/products/unicloud.php]]: With UniCloud, companies can form an elastic compute infrastructure or cloud environment that unifies provisioning, configuration and virtualization management with application configuration into a single RESTful web-services-based framework.  SGE based.
 * [[Oracle Grid Engine|http://www.oracle.com/us/products/tools/oracle-grid-engine-075549.html]]: Oracle (formerly Sun) Grid Engine software is one of the most widely deployed distributed resource managers. SGE 6.2U5 supports multiple EC2 AMIs and also has native Hadoop support.  It's both free and commercial.
 * [[RightGrid|http://www.rightscale.com/products/plans-pricing/grid-edition.php]]: The Grid Edition lets you control and manage any background or batch processing worker tasks in a scalable, fault-tolerant, and audited environment. It is ideal for processing numerous datasets.
-* [[CRdata|http://crdata.org]]: Deploy R and Bioconductor scripts. Free for small jobs.  Run at scale on EC2.
+* [[CRdata|http://crdata.org]]: Deploy R and Bioconductor scripts. Free for small jobs.  Run at scale on EC2. _(CRdata has shut down)_
 * [[Cloudnumbers|http://cloudnumbers.com]]: Scalable computing in the cloud.  Targeted at R, Python and C applications.
