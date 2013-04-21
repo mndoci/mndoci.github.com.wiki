@@ -45,6 +45,7 @@ In addition to factory libraries for Kontakt, Kore 2, Battery etc
 
 **Wishlist**
 
+* [[Quneo 3D|http://www.keithmcmillen.com/QuNeo/]] to replace the Launchpad
 * [[Nord Stage 2|http://www.nordkeyboards.com/main.asp?tm=Products&clpm=Nord_Stage_2]]. Something like the [[Korg Kronos|https://www.korg.com/kronos]] is an option as well.
 * Logic Express (or perhaps Logic Studio).  Need something for final multi-track mixing and mastering and also sample editing. 
 * iMac to replace the MBP
