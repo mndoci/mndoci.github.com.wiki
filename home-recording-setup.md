@@ -6,7 +6,7 @@ My current rig is powered of my 15" Core i5 MacBook pro
 
 **Software**
 
-* [[Ableton Live 8|http://www.ableton.com/live-8]]
+* [[Ableton Live 9|https://www.ableton.com/en/live/new-in-9]]
 	* [[Max for Live|http://www.ableton.com/maxforlive]]
 * [[Kore 2 software|http://www.native-instruments.com/#/en/products/producer/kore-2-software-edition/]] - *less used now*
 * [[Komplete 8|http://www.native-instruments.com/en/products/producer/komplete-8/]]
@@ -18,14 +18,16 @@ My current rig is powered of my 15" Core i5 MacBook pro
 **Controllers**
 
 * [[Alesis QS7|http://www.alesis.com/qs7]]
+* [[Ableton Push|https://www.ableton.com/en/push/]]
 * [[Novation Launchpad|http://www.novationmusic.com/launchpad/]]
-* [[Akai APC40|http://www.akaipro.com/apc40]]
-* [[Novation Nocturn|http://us.novationmusic.com/products/midi_controller/nocturn]]
+* [[Akai APC40|http://www.akaipro.com/apc40]] -- _Will likely sell_
+* [[Novation Nocturn|http://us.novationmusic.com/products/midi_controller/nocturn]] -- _Set aside_
 * [[touchAble|http://touch-able.com/Site/touchable.html]]
+* [[Lemur|http://liine.net/en/products/lemur/]]
 
 **Other Hardware**
 
-* [[Audio Kontrol 1|http://www.native-instruments.com/index.php?id=audiokontrol1]]
+* [[Apogee Duet|http://apogeedigital.com/products/duet.php]]
 * Mics: [[Blue Snowball|http://www.bluemic.com/products/Snowball]], [[Shure SM58|http://www.shure.com/ProAudio/Products/WiredMicrophones/us_pro_SM58-CN_content]]
 
 **Sample Libraries**
@@ -43,8 +45,6 @@ In addition to factory libraries for Kontakt, Kore 2, Battery etc
 
 **Wishlist**
 
-* Better audio interface, perhaps something from [[Apogee|http://www.apogeedigital.com/products/duet.php]] or the [[Motu Ultralite mk3|http://www.motu.com/products/motuaudio/ultralite-mk3]]
-* Logic Express (or perhaps Logic Studio).  Need something for final multi-track mixing and mastering and also sample editing.  Wondering if I can do all of those with Logic and not requiring another control surface or something like that.
-* Perhaps something like a [[Korg Kronos|https://www.korg.com/kronos]] to replace the QS7 some day (that 73 key model is yummy)
-* 27" iMac although I like having my studio with me
-
+* [[Nord Stage 2|http://www.nordkeyboards.com/main.asp?tm=Products&clpm=Nord_Stage_2]]. Something like the [[Korg Kronos|https://www.korg.com/kronos]] is an option as well.
+* Logic Express (or perhaps Logic Studio).  Need something for final multi-track mixing and mastering and also sample editing. 
+* iMac to replace the MBP
