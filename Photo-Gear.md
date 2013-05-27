@@ -1,4 +1,4 @@
-I have a new found interest in photography.  My wife and I are very interested in taking pictures of nature, buildings, landscapes and wildlife
+Over the past couple of years I've developed an interest in serious photography.  My wife and I are very interested in taking pictures of nature, buildings, landscapes and wildlife
 
 ## Camera
 
