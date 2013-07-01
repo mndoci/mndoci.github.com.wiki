@@ -11,6 +11,7 @@ Over the past couple of years I've developed an interest in serious photography.
 * [[Canon EF-S 17-55mm F/2.8 IS USM|http://www.amazon.com/gp/product/B000EW8074/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000EW8074]]
 * [[Canon 40mm EF f/2.8 STM|http://www.amazon.com/gp/product/B00894YP00/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00894YP00]]
 * [[Canon EF 50mm f/1.8 II|http://www.amazon.com/gp/product/B00007E7JU/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00007E7JU]]
+* [[Canon EF 85mm f/1.8|http://www.amazon.com/gp/product/B00007GQLU/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B00007GQLU&linkCode=as2&tag=deepaksingh-20]]
 * [[Canon EF 70-200 F/4 L IS USM|http://www.amazon.com/gp/product/B000I1X3W8/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B000I1X3W8]]
 * [[Canon EF 100-400 L F/4.5-5.6 L IS USM|http://www.bhphotovideo.com/c/product/162616-USA/Canon_2577A002AA_100_400mm_f_4_5_5_6L_IS_USM.html]]
 * [[Canon EF 100mm f/2.8 Macro USM|http://amzn.com/B00004XOM3]]
