@@ -33,8 +33,8 @@ Over the past couple of years I've developed an interest in serious photography.
     * [[Hoya 77mm UV(0) Super Multi Coated filter|http://www.amazon.com/gp/product/B00009R9EQ/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000BZL8H]] (on the 17-55)
     * [[Hoya 77mm UV(0) MC filter|http://amzn.com/B000BH5OW6]] (on the 100-400)
     * [[Marumi DHG Super Circular Polarizer CPL filter|http://amzn.com/B003QSG0HK]]
-    * [[B+W 0.6-4X Neutral Density filter|http://amzn.com/B004861JW0]]
-    * [[B+W 0.9-8x Neutral Density filter|http://amzn.com/B000RXW0AI]]
+    * [[B+W 0.6-4X #103 Neutral Density filter|http://amzn.com/B004861JW0]]
+    * [[B+W 0.9-8x #106 Neutral Density filter|http://amzn.com/B000RXW0AI]]
 * Bags
     * [[F-Stop Tilopa BC backpack|http://fstopgear.com/en/product/mountain/tilopa-bc]] with Shallow Small, Medium, and Large [[ICUs|http://fstopgear.com/en/product/mountain/icu]]
     * [[Lowepro Nova 200 AW shoulder bag|http://amzn.com/B0016J1EIQ]]
