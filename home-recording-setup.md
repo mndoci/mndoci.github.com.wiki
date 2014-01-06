@@ -8,8 +8,9 @@ My current rig is powered of my 15" Core i5 MacBook pro
 
 * [[Ableton Live 9|https://www.ableton.com/en/live/new-in-9]]
 	* [[Max for Live|http://www.ableton.com/maxforlive]]
-* [[Kore 2 software|http://www.native-instruments.com/#/en/products/producer/kore-2-software-edition/]] - *less used now*
-* [[Komplete 8|http://www.native-instruments.com/en/products/producer/komplete-8/]]
+* [[Komplete 9|http://www.native-instruments.com/en/products/komplete/bundles/komplete-9/]]
+* [[Waves Element|http://www.waves.com/plugins/element]]
+* [[Z3ta+|http://www.cakewalk.com/products/z3ta/]]
 * [[Alchemy|http://www.camelaudio.com/Alchemy.php]]
 * [[Moog Modular V|http://www.arturia.com/evolution/en/products/moogmodularv/intro.html]]
 * [[B4-II|http://www.native-instruments.com/#/en/products/producer/b4-ii/]]
@@ -19,11 +20,13 @@ My current rig is powered of my 15" Core i5 MacBook pro
 
 * [[Alesis QS7|http://www.alesis.com/qs7]]
 * [[Ableton Push|https://www.ableton.com/en/push/]]
-* [[Novation Launchpad|http://www.novationmusic.com/launchpad/]]
-* [[Akai APC40|http://www.akaipro.com/apc40]] -- _Will likely sell_
-* [[Novation Nocturn|http://us.novationmusic.com/products/midi_controller/nocturn]] -- _Set aside_
+* [[QuNeo|http://www.keithmcmillen.com/QuNeo/tour]]
+* [[QuNexus|http://www.keithmcmillen.com/qunexus/tour]]
 * [[touchAble|http://touch-able.com/Site/touchable.html]]
 * [[Lemur|http://liine.net/en/products/lemur/]]
+* [[Novation Launchpad|http://www.novationmusic.com/launchpad/]] -- _Not used_
+* [[Akai APC40|http://www.akaipro.com/apc40]] -- _Will likely sell_
+* [[Novation Nocturn|http://us.novationmusic.com/products/midi_controller/nocturn]] -- _Set aside_
 
 **Other Hardware**
 
