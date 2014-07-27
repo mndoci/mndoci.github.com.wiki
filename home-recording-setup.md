@@ -10,7 +10,7 @@ My current rig is powered by a 2013 27" iMac
 * [[CP-251 Moogerfooger Control Processor|http://www.moogmusic.com/products/moogerfoogers/cp-251-moogerfooger-control-processor]]
 * [[Moogerfooger MF-104M Analog Delay|http://www.moogmusic.com/products/moogerfoogers/mf-104m-analog-delay]]
 * [[Moogerfooger MF-105M MIDI MURF|http://www.moogmusic.com/products/moogerfoogers/mf-105m-midi-murf]]
-* [[Moogerfooger MF-108M Clusterflux|http://www.moogmusic.com/news/category/cluster-flux]]
+* [[Moogerfooger MF-108M Clusterflux|http://www.moogmusic.com/products/moogerfoogers/mf-108m-cluster-flux]]
 * Audio Interface: [[Antelop Audio Zen Studio|http://antelopeaudio.com/en/products/zen-studio-portable-audio-interface]]
 * MIDI Interface: [[iConnectMIDI4+|http://iconnectivity.com/iConnectMIDI4plus]]
 * Mics: [[Blue Snowball|http://www.bluemic.com/products/Snowball]], [[Shure SM58|http://www.shure.com/ProAudio/Products/WiredMicrophones/us_pro_SM58-CN_content]]
