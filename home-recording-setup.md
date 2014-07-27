@@ -25,7 +25,6 @@ My current rig is powered by a 2013 27" iMac
 
 **Software**
 
-<<<<<<< HEAD
 * [[Ableton Live 9 Suite|https://www.ableton.com/en/live/new-in-9/]]
 	* [[Max for Live|http://www.ableton.com/maxforlive]]
 * [[Komplete 9|http://www.native-instruments.com/en/products/komplete/bundles/komplete-9/]]
@@ -35,13 +34,18 @@ My current rig is powered by a 2013 27" iMac
 * [[Komplete 9|http://www.native-instruments.com/en/products/komplete/bundles/komplete-9/]]
 * [[Waves Element|http://www.waves.com/plugins/element]]
 * [[Z3ta+|http://www.cakewalk.com/products/z3ta/]]
->>>>>>> 0d493ba05dab9bc7112ddc94f703028c84dd454d
+
+=======
+* [[Ableton Live 9|https://www.ableton.com/en/live/new-in-9]]
+	* [[Max for Live|http://www.ableton.com/maxforlive]]
+* [[Komplete 9|http://www.native-instruments.com/en/products/komplete/bundles/komplete-9/]]
+* [[Waves Element|http://www.waves.com/plugins/element]]
+* [[Z3ta+|http://www.cakewalk.com/products/z3ta/]]
 * [[Alchemy|http://www.camelaudio.com/Alchemy.php]]
 * [[Moog Modular V|http://www.arturia.com/evolution/en/products/moogmodularv/intro.html]]
 * [[B4-II|http://www.native-instruments.com/#/en/products/producer/b4-ii/]]
 * FX: [[Izotope Ozone|http://www.izotope.com/products/audio/ozone/]] and plugins from [[PSP Audio|http://www.pspaudioware.com/]], and [[Ohm Force|http://www.ohmforce.com/]]
 
-<<<<<<< HEAD
 =======
 **Controllers**
 
@@ -69,19 +73,22 @@ In addition to factory libraries for Kontakt, Kore 2, Battery etc
 * Absynth Twilights (Kore)
 * [[Pure Tabla|http://www.zero-g.co.uk/index.cfm?articleid=392]]
 
->>>>>>> 0d493ba05dab9bc7112ddc94f703028c84dd454d
 **Miscellaneous**
 
 * All finished music is uploaded to [[Soundcloud|http://soundcloud.com/dnm]]
 
 **Wishlist**
 
-<<<<<<< HEAD
 * [[On Amazon|http://amzn.com/w/2ZUTCK1A8KDLI]]
 * [[At Sweetwater|http://www.sweetwater.com/wishlist/89c5017e24de78d9aa103f0d8674a3f5]]
 =======
 * [[Quneo 3D|http://www.keithmcmillen.com/QuNeo/]] to replace the Launchpad
 * [[Nord Stage 2|http://www.nordkeyboards.com/main.asp?tm=Products&clpm=Nord_Stage_2]]. Something like the [[Korg Kronos|https://www.korg.com/kronos]] is an option as well.
-* Logic Express (or perhaps Logic Studio).  Need something for final multi-track mixing and mastering and also sample editing. 
+* Logic Express (or perhaps Logic Studio).  Need something for final multi-track mixing and mastering and also sample editing.
 * iMac to replace the MBP
->>>>>>> 0d493ba05dab9bc7112ddc94f703028c84dd454d
+
+=======
+* [[Quneo 3D|http://www.keithmcmillen.com/QuNeo/]] to replace the Launchpad
+* [[Nord Stage 2|http://www.nordkeyboards.com/main.asp?tm=Products&clpm=Nord_Stage_2]]. Something like the [[Korg Kronos|https://www.korg.com/kronos]] is an option as well.
+* Logic Express (or perhaps Logic Studio).  Need something for final multi-track mixing and mastering and also sample editing.
+* iMac to replace the MBP
