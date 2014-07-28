@@ -9,7 +9,7 @@ My current rig is powered by a 2013 27" iMac
 * [[Moog Slim Phatty|http://www.moogmusic.com/products/phattys/slim-phatty]]
 * [[CP-251 Moogerfooger Control Processor|http://www.moogmusic.com/products/moogerfoogers/cp-251-moogerfooger-control-processor]]
 * [[Moogerfooger MF-104M Analog Delay|http://www.moogmusic.com/products/moogerfoogers/mf-104m-analog-delay]]
-* [[Moogerfooger MF-105M MIDI MURF|http://www.moogmusic.com/products/moogerfoogers/mf-105m-midi-murf]]
+* [[Moogerfooger MF-105M MIDI MuRF|http://www.moogmusic.com/products/moogerfoogers/mf-105m-midi-murf]]
 * [[Moogerfooger MF-108M Clusterflux|http://www.moogmusic.com/products/moogerfoogers/mf-108m-cluster-flux]]
 * Audio Interface: [[Antelop Audio Zen Studio|http://antelopeaudio.com/en/products/zen-studio-portable-audio-interface]]
 * MIDI Interface: [[iConnectMIDI4+|http://iconnectivity.com/iConnectMIDI4plus]]
@@ -35,15 +35,6 @@ My current rig is powered by a 2013 27" iMac
 * [[Moog Modular V|http://www.arturia.com/evolution/en/products/moogmodularv/intro.html]]
 * [[B4-II|http://www.native-instruments.com/#/en/products/producer/b4-ii/]]
 * FX: [[Izotope Ozone|http://www.izotope.com/products/audio/ozone/]] and plugins from [[PSP Audio|http://www.pspaudioware.com/]], and [[Ohm Force|http://www.ohmforce.com/]]
-
-**Sample Libraries**
-
-In addition to factory libraries for Kontakt, Kore 2, Battery etc
-
-* Outer Limits (Kontakt)
-* Kontakt Experience (Kontakt)
-* Absynth Twilights (Kore)
-* [[Pure Tabla|http://www.zero-g.co.uk/index.cfm?articleid=392]]
 
 **Miscellaneous**
 
