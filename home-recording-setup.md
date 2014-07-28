@@ -18,6 +18,7 @@ My current rig is powered by a 2013 27" iMac
 **Controllers**
 
 * [[Yamaha CP-33|http://usa.yamaha.com/products/music-production/stagepianos/cp33/?mode=model]]
+* [[Moog EP-3|http://www.moogmusic.com/products/accessories/ep-3-expression-pedal]] x 2
 * [[Ableton Push|https://www.ableton.com/en/push/]]
 * [[KMI QuNeo|http://www.keithmcmillen.com/QuNeo/]]
 * [[KMI QuNexus|http://www.keithmcmillen.com/QuNexus/]]
