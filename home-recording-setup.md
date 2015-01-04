@@ -1,4 +1,4 @@
-In addition to my interests in science and computing, I have a deep interest in music, especially synthesizers, and recording techniques.  
+In addition to my interests in science and computing, I have a deep interest in music, especially synthesizers and recording techniques.  
 
 ## My Rig
 
