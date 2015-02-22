@@ -1,6 +1,4 @@
-In addition to my interests in science and computing, I have a deep interest in music, especially synthesizers and recording techniques.  
-
-My current rig is centered around a 2013 27" iMac and an growing array of (mostly) analog hardware
+I dabble in music and music production when time permits and definitely have more gear than I have time for.  My current rig is centered around a 2013 27" iMac, Ableton Live, and a growing array of (mostly) analog hardware
 
 ### Synths and keyboards
 
