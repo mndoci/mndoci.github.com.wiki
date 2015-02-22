@@ -66,4 +66,4 @@ The goal is to build this single row (3U, 84 hp) synth: https://www.modulargrid.
 
 **Retired/Going on Sale**
 
-* "[[Moog Slim Phatty|http://www.moogmusic.com/products/phattys/slim-phatty]]
+* [[Moog Slim Phatty|http://www.moogmusic.com/products/phattys/slim-phatty]]
