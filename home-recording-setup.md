@@ -58,12 +58,12 @@ The goal is to build [[this|https://www.modulargrid.net/e/racks/view/156427]] si
 
 ### Wishlist
 
-* [[Amazon|http://amzn.com/w/2ZUTCK1A8KDLI]]
 * [[Sweetwater|http://www.sweetwater.com/wishlist/89c5017e24de78d9aa103f0d8674a3f5]]
 * [[Modular Grid|https://www.modulargrid.net/e/racks/view/120442]]
+* [[Amazon|http://amzn.com/w/2ZUTCK1A8KDLI]]
 
 ### Retired/Going on Sale
 
 * [[Moog Slim Phatty|http://www.moogmusic.com/products/phattys/slim-phatty]]
-* Akai APC40 (Mk I)
-* Novation Launchpad (original)
+* [[Akai APC40 (Mk I)|http://www.akaipro.com/product/apc40]]
+* [[Novation Launchpad (original)|http://us.novationmusic.com/midi-controllers-digital-dj/launchpad]]
