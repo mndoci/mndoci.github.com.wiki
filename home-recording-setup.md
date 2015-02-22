@@ -16,7 +16,7 @@ My current rig is centered around a 2013 27" iMac and an growing array of (mostl
 * [[Make Noise Function|http://www.makenoisemusic.com/function.shtml]]
 * [[Make Noise Optimix|http://www.makenoisemusic.com/optomix.shtml]]
 
-The goal is to build this single row (3U, 84 hp) synth: https://www.modulargrid.net/e/racks/view/156427
+The goal is to build [[this|https://www.modulargrid.net/e/racks/view/156427]] single row (3U, 84 hp) synth
 
 **Pedals and effects**
 
