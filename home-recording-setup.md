@@ -10,7 +10,7 @@ I dabble in music and music production when time permits and definitely have mor
 
 * [[Mutable Instuments Braids|http://mutable-instruments.net/modules/braids]]
 * [[Make Noise Function|http://www.makenoisemusic.com/function.shtml]]
-* [[Make Noise Optimix|http://www.makenoisemusic.com/optomix.shtml]]
+* [[Make Noise Optomix|http://www.makenoisemusic.com/optomix.shtml]]
 
 The goal is to build [[this|https://www.modulargrid.net/e/racks/view/156427]] single row (3U, 84 hp) synth
 
