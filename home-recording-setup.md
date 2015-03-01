@@ -12,7 +12,7 @@ I dabble in music and music production when time permits and definitely have mor
 * [[Make Noise Function|http://www.makenoisemusic.com/function.shtml]]
 * [[Make Noise Optomix|http://www.makenoisemusic.com/optomix.shtml]]
 
-The goal is to build [[this|https://www.modulargrid.net/e/racks/view/156427]] single row (3U, 84 hp) synth
+The goal is to build something like [[this|https://www.modulargrid.net/e/racks/view/158384]] or [[this|https://www.modulargrid.net/e/racks/view/156427]] single row (3U, 84 hp) synth.
 
 ### Pedals and effects
 
@@ -57,7 +57,7 @@ The goal is to build [[this|https://www.modulargrid.net/e/racks/view/156427]] si
 ### Wishlist
 
 * [[Sweetwater|http://www.sweetwater.com/wishlist/89c5017e24de78d9aa103f0d8674a3f5]]
-* [[Modular Grid|https://www.modulargrid.net/e/racks/view/120442]]
+* [[Modular Grid|https://www.modulargrid.net/e/racks/command_center/44374]]
 * [[Amazon|http://amzn.com/w/2ZUTCK1A8KDLI]]
 
 ### Retired/Going on Sale
