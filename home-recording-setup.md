@@ -9,10 +9,13 @@ I dabble in music and music production when time permits and definitely have mor
 ### Eurorack modules
 
 * [[Mutable Instuments Braids|http://mutable-instruments.net/modules/braids]]
-* [[Make Noise Function|http://www.makenoisemusic.com/function.shtml]]
+* [[Make Noise Maths|http://www.makenoisemusic.com/maths.shtml]]
 * [[Make Noise Optomix|http://www.makenoisemusic.com/optomix.shtml]]
+* [[Make Noise Richter Wobblebug|http://www.makenoisemusic.com/wobblebug.shtml]]
+* [[Expert Sleepers ES-3 Mk III|http://expert-sleepers.co.uk/es3.html]]
+* [[Tiptop Audio µZeus|http://www.tiptopaudio.com/zeusmicro.php]]
 
-The goal is to build something like [[this|https://www.modulargrid.net/e/racks/view/158384]] or [[this|https://www.modulargrid.net/e/racks/view/156427]] single row (3U, 84 hp) synth.
+[[Planned 84 hp Eurorack|https://www.modulargrid.net/e/racks/view/166775]]
 
 ### Pedals and effects
 
@@ -20,7 +23,8 @@ The goal is to build something like [[this|https://www.modulargrid.net/e/racks/v
 * [[Moogerfooger MF-104M Analog Delay|http://www.moogmusic.com/products/moogerfoogers/mf-104m-analog-delay]]
 * [[Moogerfooger MF-105M MIDI MuRF|http://www.moogmusic.com/products/moogerfoogers/mf-105m-midi-murf]]
 * [[Moogerfooger MF-108M Clusterflux|http://www.moogmusic.com/products/moogerfoogers/mf-108m-cluster-flux]]
-* [[Electro-Harmonix Cathedral|http://www.ehx.com/products/cathedral]]
+* [[Strymon blueSky|http://www.strymon.net/products/bluesky/]]
+* [[Electro-Harmonix Cathedral|http://www.ehx.com/products/cathedral]] -- _May retire this_
 
 ### Controllers
 
