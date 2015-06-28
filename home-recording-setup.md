@@ -13,9 +13,12 @@ I dabble in music and music production when time permits and definitely have mor
 * [[Make Noise Optomix|http://www.makenoisemusic.com/optomix.shtml]]
 * [[Make Noise Richter Wobblebug|http://www.makenoisemusic.com/wobblebug.shtml]]
 * [[Expert Sleepers ES-3 Mk III|http://expert-sleepers.co.uk/es3.html]]
+* [[Expert Sleepers Disting|http://expert-sleepers.co.uk/disting.html]]
+* [[Make Noise MMG|http://www.makenoisemusic.com/mmg.shtml]]
+* [[Intellijel Mult|http://www.intellijel.com/eurorack-modules/mult/]]
 * [[Tiptop Audio µZeus|http://www.tiptopaudio.com/zeusmicro.php]]
 
-[[Planned 84 hp Eurorack|https://www.modulargrid.net/e/racks/view/166775]]
+[[On Modulargrid|https://www.modulargrid.net/e/racks/view/159781]]
 
 ### Pedals and effects
 
@@ -24,7 +27,7 @@ I dabble in music and music production when time permits and definitely have mor
 * [[Moogerfooger MF-105M MIDI MuRF|http://www.moogmusic.com/products/moogerfoogers/mf-105m-midi-murf]]
 * [[Moogerfooger MF-108M Clusterflux|http://www.moogmusic.com/products/moogerfoogers/mf-108m-cluster-flux]]
 * [[Strymon blueSky|http://www.strymon.net/products/bluesky/]]
-* [[Electro-Harmonix Cathedral|http://www.ehx.com/products/cathedral]] -- _May retire this_
+* [[Electro-Harmonix Cathedral|http://www.ehx.com/products/cathedral]] -- _Currently offline_
 
 ### Controllers
 
@@ -53,6 +56,7 @@ I dabble in music and music production when time permits and definitely have mor
 * [[Moog Modular V|http://www.arturia.com/evolution/en/products/moogmodularv/intro.html]]
 * [[B4-II|http://www.native-instruments.com/#/en/products/producer/b4-ii/]]
 * FX: [[Izotope Ozone|http://www.izotope.com/products/audio/ozone/]] and plugins from [[PSP Audio|http://www.pspaudioware.com/]], and [[Ohm Force|http://www.ohmforce.com/]]
+* Modular Patching: [[Expert Sleepers Silent Way|http://www.expert-sleepers.co.uk/silentway.html]]
 
 ### Miscellaneous
 
