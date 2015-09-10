@@ -10,31 +10,35 @@ I dabble in music and music production when time permits and definitely have mor
 
 * [[Mutable Instuments Braids|http://mutable-instruments.net/modules/braids]]
 * [[Make Noise Maths|http://www.makenoisemusic.com/maths.shtml]]
+* [[Make Noise René|http://www.makenoisemusic.com/rene.shtml]]
 * [[Make Noise Optomix|http://www.makenoisemusic.com/optomix.shtml]]
 * [[Make Noise Richter Wobblebug|http://www.makenoisemusic.com/wobblebug.shtml]]
+* [[Make Noise MMG|http://www.makenoisemusic.com/mmg.shtml]]
+* [[Make Noise tELHARMONIC|http://www.makenoisemusic.com/telharmonic.html]]
 * [[Expert Sleepers ES-3 Mk III|http://expert-sleepers.co.uk/es3.html]]
 * [[Expert Sleepers Disting|http://expert-sleepers.co.uk/disting.html]]
-* [[Make Noise MMG|http://www.makenoisemusic.com/mmg.shtml]]
+* [[Intellijel Dixie II|http://intellijel.com/eurorack-modules/dixie-ii/]]
 * [[Intellijel Mult|http://www.intellijel.com/eurorack-modules/mult/]]
-* [[Tiptop Audio µZeus|http://www.tiptopaudio.com/zeusmicro.php]]
+* [[Tiptop Audio µZeus|http://www.tiptopaudio.com/zeusmicro.php]] x 2
 
 [[On Modulargrid|https://www.modulargrid.net/e/racks/view/159781]]
 
 ### Pedals and effects
 
-* [[CP-251 Moogerfooger Control Processor|http://www.moogmusic.com/products/moogerfoogers/cp-251-moogerfooger-control-processor]]
 * [[Moogerfooger MF-104M Analog Delay|http://www.moogmusic.com/products/moogerfoogers/mf-104m-analog-delay]]
 * [[Moogerfooger MF-105M MIDI MuRF|http://www.moogmusic.com/products/moogerfoogers/mf-105m-midi-murf]]
 * [[Moogerfooger MF-108M Clusterflux|http://www.moogmusic.com/products/moogerfoogers/mf-108m-cluster-flux]]
+* [[CP-251 Moogerfooger Control Processor|http://www.moogmusic.com/products/moogerfoogers/cp-251-moogerfooger-control-processor]] -- *Temporarily on hiatus due to space issues*
 * [[Strymon blueSky|http://www.strymon.net/products/bluesky/]]
+* [[Eventide H9|https://www.eventideaudio.com/products/stompboxes/multi-effect-processor/h9]]
 * [[Electro-Harmonix Cathedral|http://www.ehx.com/products/cathedral]] -- _Currently offline_
 
 ### Controllers
 
 * [[Ableton Push|https://www.ableton.com/en/push/]]
+* [[Moog EP-3|http://www.moogmusic.com/products/accessories/ep-3-expression-pedal]] x 2
 * [[KMI QuNeo|http://www.keithmcmillen.com/QuNeo/]]
 * [[KMI QuNexus|http://www.keithmcmillen.com/QuNexus/]]
-* [[Moog EP-3|http://www.moogmusic.com/products/accessories/ep-3-expression-pedal]] x 2
 * [[touchAble|http://www.touch-able.com/]]
 * [[Lemur|https://liine.net/en/products/lemur/]]
 
