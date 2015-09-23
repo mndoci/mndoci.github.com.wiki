@@ -9,6 +9,7 @@ I dabble in music and music production when time permits and definitely have mor
 ### Eurorack modules
 
 * [[Mutable Instuments Braids|http://mutable-instruments.net/modules/braids]]
+* [[Mutable Instruments Shades|http://mutable-instruments.net/modules/shades]]
 * [[Make Noise Maths|http://www.makenoisemusic.com/maths.shtml]]
 * [[Make Noise René|http://www.makenoisemusic.com/rene.shtml]]
 * [[Make Noise Optomix|http://www.makenoisemusic.com/optomix.shtml]]
@@ -19,6 +20,8 @@ I dabble in music and music production when time permits and definitely have mor
 * [[Expert Sleepers Disting|http://expert-sleepers.co.uk/disting.html]]
 * [[Intellijel Dixie II|http://intellijel.com/eurorack-modules/dixie-ii/]]
 * [[Intellijel Mult|http://www.intellijel.com/eurorack-modules/mult/]]
+* [[4ms Rotating Clock Divider|http://www.4mspedals.com/rcd.php]]
+* [[WMD/SSF Tool-Box|https://www.wmdevices.com/wmdssftoolboxmanual.pdf]]
 * [[Tiptop Audio µZeus|http://www.tiptopaudio.com/zeusmicro.php]] x 2
 
 [[On Modulargrid|https://www.modulargrid.net/e/racks/view/159781]]
