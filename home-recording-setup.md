@@ -76,7 +76,6 @@ I have the following but no longer use them
 
 ### Wishlist
 
-* [[Sweetwater|http://www.sweetwater.com/wishlist/89c5017e24de78d9aa103f0d8674a3f5]]
 * [[Modular Grid|https://www.modulargrid.net/e/racks/command_center/44374]]
 * [[Amazon|http://amzn.com/w/2ZUTCK1A8KDLI]]
 
