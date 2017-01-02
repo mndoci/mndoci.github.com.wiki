@@ -1,11 +1,5 @@
 This Wiki accompanies my [[portal page|http://mndoci.github.com]].  Here you will find various resources of interest for scientific computing, cloud computing and electronic music.
 
-h2. Science & Computing
-
-* [[Computing in the Cloud]]
-* [[Life Science Apps on AWS]]
-* [[AWS-related Life Science publications]]
-
 h2. Music & Recording
 
 * [[Home recording setup]]
@@ -15,3 +9,11 @@ h2. Music & Recording
 h2. Photography
 
 * [[Photo Gear]]
+
+h2. Science & Computing
+
+_The links here haven't been updated in a while, but there's a lot of historical value so keeping them updated_
+
+* [[Computing in the Cloud]]
+* [[Life Science Apps on AWS]]
+* [[AWS-related Life Science publications]]

@@ -9,18 +9,27 @@ I dabble in music and music production when time permits and definitely have mor
 ### Eurorack modules
 
 * [[Mutable Instuments Braids|http://mutable-instruments.net/modules/braids]]
+* [[Mutable Instruments Clouds|http://mutable-instruments.net/modules/clouds]]
 * [[Mutable Instruments Shades|http://mutable-instruments.net/modules/shades]]
-* [[Make Noise Maths|http://www.makenoisemusic.com/maths.shtml]]
-* [[Make Noise René|http://www.makenoisemusic.com/rene.shtml]]
-* [[Make Noise Optomix|http://www.makenoisemusic.com/optomix.shtml]]
-* [[Make Noise Richter Wobblebug|http://www.makenoisemusic.com/wobblebug.shtml]]
-* [[Make Noise MMG|http://www.makenoisemusic.com/mmg.shtml]]
-* [[Make Noise tELHARMONIC|http://www.makenoisemusic.com/telharmonic.html]]
+* [[Mutable Instruments Peaks|http://mutable-instruments.net/modules/peaks]]
+* [[Make Noise Maths|http://www.makenoisemusic.com/modules/maths]]
+* [[Make Noise René|http://www.makenoisemusic.com/modules/rene]]
+* [[Make Noise Optomix|http://www.makenoisemusic.com/modules/optomix]]
+* [[Make Noise Richter Wobblebug|http://www.makenoisemusic.com/modules/richter-wobblebug]]
+* [[Make Noise MMG|http://www.makenoisemusic.com/modules/mmg]]
+* [[Make Noise tELHARMONIC|http://www.makenoisemusic.com/modules/telharmonic]]
+* [[Make Noise Pressure Points|http://www.makenoisemusic.com/modules/pressure-points]]
+* [[Male Noise Brains|http://www.makenoisemusic.com/modules/brains]]
+* [[Male Noise Echophon|http://www.makenoisemusic.com/modules/echophon]]
 * [[Expert Sleepers ES-3 Mk III|http://expert-sleepers.co.uk/es3.html]]
 * [[Expert Sleepers Disting|http://expert-sleepers.co.uk/disting.html]]
 * [[Intellijel Dixie II|http://intellijel.com/eurorack-modules/dixie-ii/]]
-* [[Intellijel Mult|http://www.intellijel.com/eurorack-modules/mult/]]
+* [[Intellijel Mult|http://www.intellijel.com/eurorack-modules/mult/]] x 2
+* [[Intelijel µFold II|https://intellijel.com/eurorack-modules/%C2%B5fold-ii/]]
+* [[Intelijel µFold II|https://intellijel.com/eurorack-modules/triatt/]]
 * [[4ms Rotating Clock Divider|http://www.4mspedals.com/rcd.php]]
+* [[4ms Spectral Multiband Resonator|http://www.4mspedals.com/smr.php]]
+* [[Moog Mother-32|https://www.moogmusic.com/products/semi-modular/mother-32]]
 * [[WMD/SSF Tool-Box|https://www.wmdevices.com/wmdssftoolboxmanual.pdf]]
 * [[Tiptop Audio µZeus|http://www.tiptopaudio.com/zeusmicro.php]] x 2
 
@@ -28,18 +37,20 @@ I dabble in music and music production when time permits and definitely have mor
 
 ### Pedals and effects
 
+* [[Strymon blueSky|http://www.strymon.net/products/bluesky/]]
+* [[Eventide H9|https://www.eventideaudio.com/products/stompboxes/multi-effect-processor/h9]] x 2
 * [[Moogerfooger MF-104M Analog Delay|http://www.moogmusic.com/products/moogerfoogers/mf-104m-analog-delay]]
 * [[Moogerfooger MF-105M MIDI MuRF|http://www.moogmusic.com/products/moogerfoogers/mf-105m-midi-murf]]
 * [[Moogerfooger MF-108M Clusterflux|http://www.moogmusic.com/products/moogerfoogers/mf-108m-cluster-flux]]
-* [[CP-251 Moogerfooger Control Processor|http://www.moogmusic.com/products/moogerfoogers/cp-251-moogerfooger-control-processor]] -- *Temporarily on hiatus due to space issues*
-* [[Strymon blueSky|http://www.strymon.net/products/bluesky/]]
-* [[Eventide H9|https://www.eventideaudio.com/products/stompboxes/multi-effect-processor/h9]]
+* [[CP-251 Moogerfooger Control Processor|http://www.moogmusic.com/products/moogerfoogers/cp-251-moogerfooger-control-processor]] -- *The Moogerfoogers are on hiatus due to space issues*
+
 * [[Electro-Harmonix Cathedral|http://www.ehx.com/products/cathedral]] -- _Currently offline_
 
-### Controllers
+### Controllers and Expression
 
-* [[Ableton Push|https://www.ableton.com/en/push/]]
+* [[Ableton Push 2|https://www.ableton.com/en/push/]]
 * [[Moog EP-3|http://www.moogmusic.com/products/accessories/ep-3-expression-pedal]] x 2
+* [[Akai MIDImix|http://www.akaipro.com/product/midimix]]
 * [[KMI QuNeo|http://www.keithmcmillen.com/QuNeo/]]
 * [[KMI QuNexus|http://www.keithmcmillen.com/QuNexus/]]
 * [[touchAble|http://www.touch-able.com/]]
