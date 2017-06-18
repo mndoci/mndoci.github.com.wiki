@@ -2,9 +2,13 @@ I dabble in music and music production when time permits and definitely have mor
 
 ### Synths and keyboards
 
+* [[Yamaha CP-33|http://usa.yamaha.com/products/music-production/stagepianos/cp33/?mode=model]] *-- Functions as a master controller*
 * [[Moog Sub 37|http://www.moogmusic.com/products/phattys/sub-37]]
 * [[Arturia MicroBrute|http://www.arturia.com/products/hardware-synths/microbrute/overview]]
-* [[Yamaha CP-33|http://usa.yamaha.com/products/music-production/stagepianos/cp33/?mode=model]]
+
+### Drum Machines and Samplers
+
+* [[Arturia Drumbrute|https://www.arturia.com/drumbrute/overview]]
 
 ### Eurorack modules
 
@@ -60,25 +64,17 @@ I dabble in music and music production when time permits and definitely have mor
 
 * Audio Interface: [[Antelop Audio Zen Studio|http://antelopeaudio.com/en/products/zen-studio-portable-audio-interface]]
 * MIDI Interface: [[iConnectMIDI4+|http://iconnectivity.com/iConnectMIDI4plus]]
-* Mics: [[Shure SM58|http://www.shure.com/ProAudio/Products/WiredMicrophones/us_pro_SM58-CN_content]], [[Blue Snowball|http://www.bluemic.com/products/Snowball]]
+* Mics: [[Shure SM58|http://www.shure.com/ProAudio/Products/WiredMicrophones/us_pro_SM58-CN_content]], [[Blue Snowball|http://www.bluemic.com/products/Snowball]], [[Apogee One|http://www.apogeedigital.com/products/one]]
 
 
 ### Software
 
 * [[Ableton Live 9|https://www.ableton.com/en/live/new-in-9]]
 	* [[Max for Live|http://www.ableton.com/maxforlive]]
-* [[Komplete 9|http://www.native-instruments.com/en/products/komplete/bundles/komplete-9/]]
-	* [[Reaktor 6|http://www.native-instruments.com/en/products/komplete/synths/reaktor-6/]]
+* [[Komplete 11 Ultimate|https://www.native-instruments.com/en/products/komplete/bundles/komplete-11-ultimate/]]
+	* I primarily use [[Reaktor|hhttps://www.native-instruments.com/en/products/komplete/synths/reaktor-6/]], [[Kontakt|https://www.native-instruments.com/en/products/komplete/samplers/kontakt-5/, and [[Massive|https://www.native-instruments.com/en/products/komplete/synths/massive/]]
 * FX: [[Izotope Ozone|http://www.izotope.com/products/audio/ozone/]] and plugins from [[PSP Audio|http://www.pspaudioware.com/]] and [[Ohm Force|http://www.ohmforce.com/]]
 * Modular Patching: [[Expert Sleepers Silent Way|http://www.expert-sleepers.co.uk/silentway.html]]
-
-I have the following but no longer use them
-
-* [[Waves Element|http://www.waves.com/plugins/element]]
-* [[Z3ta+|http://www.cakewalk.com/products/z3ta/]]
-* [[Alchemy|http://www.camelaudio.com/Alchemy.php]]
-* [[Moog Modular V|http://www.arturia.com/evolution/en/products/moogmodularv/intro.html]]
-* [[B4-II|http://www.native-instruments.com/#/en/products/producer/b4-ii/]]
 
 
 ### Miscellaneous
@@ -89,6 +85,14 @@ I have the following but no longer use them
 
 * [[Modular Grid|https://www.modulargrid.net/e/racks/command_center/44374]]
 * [[Amazon|http://amzn.com/w/2ZUTCK1A8KDLI]]
+
+### Software no longer in use
+
+* [[Waves Element|http://www.waves.com/plugins/element]]
+* [[Z3ta+|http://www.cakewalk.com/products/z3ta/]]
+* [[Alchemy|http://www.camelaudio.com/Alchemy.php]]
+* [[Moog Modular V|http://www.arturia.com/evolution/en/products/moogmodularv/intro.html]]
+* [[B4-II|http://www.native-instruments.com/#/en/products/producer/b4-ii/]]
 
 ### Retired/Going on Sale
 
