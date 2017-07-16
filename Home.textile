@@ -1,4 +1,4 @@
-This Wiki accompanies my [[portal page|http://mndoci.github.com]].  Here you will find various resources of interest for scientific computing, cloud computing and electronic music.
+This Wiki accompanies my [[portal page|http://mndoci.github.com]].  Here you will find various resources of interest for scientific computing, cloud computing, photography, and electronic music.
 
 h2. Music & Recording
 
