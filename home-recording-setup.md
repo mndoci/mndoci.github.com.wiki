@@ -4,6 +4,7 @@ I dabble in music and music production when time permits and definitely have mor
 
 * [[Yamaha CP-33|http://usa.yamaha.com/products/music-production/stagepianos/cp33/?mode=model]] *-- Functions as a master controller*
 * [[Moog Sub 37|http://www.moogmusic.com/products/phattys/sub-37]]
+* [[Korg Minilogue|http://www.korg.com/us/products/synthesizers/minilogue/]]
 * [[Arturia MicroBrute|http://www.arturia.com/products/hardware-synths/microbrute/overview]]
 
 ### Drum Machines and Samplers
@@ -42,7 +43,7 @@ I dabble in music and music production when time permits and definitely have mor
 ### Pedals and effects
 
 * [[Strymon blueSky|http://www.strymon.net/products/bluesky/]]
-* [[Eventide H9|https://www.eventideaudio.com/products/stompboxes/multi-effect-processor/h9]] x 2
+* [[Eventide H9|https://www.eventideaudio.com/products/stompboxes/multi-effect-processor/h9]] x 3
 * [[Moogerfooger MF-104M Analog Delay|http://www.moogmusic.com/products/moogerfoogers/mf-104m-analog-delay]]
 * [[Moogerfooger MF-105M MIDI MuRF|http://www.moogmusic.com/products/moogerfoogers/mf-105m-midi-murf]]
 * [[Moogerfooger MF-108M Clusterflux|http://www.moogmusic.com/products/moogerfoogers/mf-108m-cluster-flux]]
