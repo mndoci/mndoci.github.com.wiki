@@ -40,30 +40,51 @@ I dabble in music and music production when time permits and definitely have mor
 
 [[On Modulargrid|https://www.modulargrid.net/e/racks/view/159781]]
 
+### Guitars
+
+* [[Fender Standard Stratocaster HSS | http://shop.fender.com/en-US/electric-guitars/stratocaster/standard-stratocaster-hss/product-014470.html]].  Mine is Lake Placid Blue with a Rosewood Fingerboard
+
 ### Pedals and effects
 
-* [[Strymon blueSky|http://www.strymon.net/products/bluesky/]]
-* [[Eventide H9|https://www.eventideaudio.com/products/stompboxes/multi-effect-processor/h9]] x 3
-* [[Moogerfooger MF-104M Analog Delay|http://www.moogmusic.com/products/moogerfoogers/mf-104m-analog-delay]]
-* [[Moogerfooger MF-105M MIDI MuRF|http://www.moogmusic.com/products/moogerfoogers/mf-105m-midi-murf]]
-* [[Moogerfooger MF-108M Clusterflux|http://www.moogmusic.com/products/moogerfoogers/mf-108m-cluster-flux]]
-* [[CP-251 Moogerfooger Control Processor|http://www.moogmusic.com/products/moogerfoogers/cp-251-moogerfooger-control-processor]] -- *The Moogerfoogers are on hiatus due to space issues*
+**Moog Sub37 Pedalboard**
 
-* [[Electro-Harmonix Cathedral|http://www.ehx.com/products/cathedral]] -- _Currently offline_
+* [[Strymon blueSky|http://www.strymon.net/products/bluesky/]]
+* [[Eventide H9|https://www.eventideaudio.com/products/stompboxes/multi-effect-processor/h9]]
+* [[Moogerfooger MF-104M Analog Delay|http://www.moogmusic.com/products/moogerfoogers/mf-104m-analog-delay]]
+* [[Moogerfooger MF-108M Clusterflux|http://www.moogmusic.com/products/moogerfoogers/mf-108m-cluster-flux]]
+
+**Fender Stratocaster Pedalboard**
+
+* [[Electro-Harmonix Nano Big Muff | https://www.ehx.com/products/nano-big-muff-pi]]
+* [[Electro-Harmonix Canyon | https://www.ehx.com/products/canyon]]
+* [[Eventide H9|https://www.eventideaudio.com/products/stompboxes/multi-effect-processor/h9]]
+* [[Electro-Harmonix Cathedral|http://www.ehx.com/products/cathedral]]
+* [[Boss FV-500H | https://www.boss.info/us/products/fv-500h_500l/]]
+
+**Eurorack Pedalboard**
+
+* [[Eventide H9|https://www.eventideaudio.com/products/stompboxes/multi-effect-processor/h9]]
+
+**Currently on Hiatus**
+
+* [[Moogerfooger MF-105M MIDI MuRF|http://www.moogmusic.com/products/moogerfoogers/mf-105m-midi-murf]]
+* [[CP-251 Moogerfooger Control Processor|http://www.moogmusic.com/products/moogerfoogers/cp-251-moogerfooger-control-processor]]
+
+
 
 ### Controllers and Expression
 
 * [[Ableton Push 2|https://www.ableton.com/en/push/]]
 * [[Moog EP-3|http://www.moogmusic.com/products/accessories/ep-3-expression-pedal]] x 2
 * [[Akai MIDImix|http://www.akaipro.com/product/midimix]]
-* [[KMI QuNeo|http://www.keithmcmillen.com/QuNeo/]]
 * [[KMI QuNexus|http://www.keithmcmillen.com/QuNexus/]]
 * [[touchAble|http://www.touch-able.com/]]
 * [[Lemur|https://liine.net/en/products/lemur/]]
+* [[KMI QuNeo|http://www.keithmcmillen.com/QuNeo/]] *-- Currently on hiatus--*
 
-### Other hardware
+### Other Hardware
 
-* Audio Interface: [[Antelop Audio Zen Studio|http://antelopeaudio.com/en/products/zen-studio-portable-audio-interface]]
+* Audio Interface: [[Antelope Audio Zen Studio+ |http://en.antelopeaudio.com/products/zen-studio-plus/]]
 * MIDI Interface: [[iConnectMIDI4+|http://iconnectivity.com/iConnectMIDI4plus]]
 * Mics: [[Shure SM58|http://www.shure.com/ProAudio/Products/WiredMicrophones/us_pro_SM58-CN_content]], [[Blue Snowball|http://www.bluemic.com/products/Snowball]], [[Apogee One|http://www.apogeedigital.com/products/one]]
 
@@ -81,11 +102,6 @@ I dabble in music and music production when time permits and definitely have mor
 ### Miscellaneous
 
 * All finished music is uploaded to [[Soundcloud|http://soundcloud.com/dnm]]
-
-### Wishlist
-
-* [[Modular Grid|https://www.modulargrid.net/e/racks/command_center/44374]]
-* [[Amazon|http://amzn.com/w/2ZUTCK1A8KDLI]]
 
 ### Software no longer in use
 
