@@ -3,7 +3,7 @@ The photo and video gear keeps expanding. Video is new, the photo has been going
 ## Camera
 
 * [[Canon EOS 7D|https://www.usa.canon.com/internet/portal/us/home/products/details/cameras/eos-dslr-and-mirrorless-cameras/dslr/eos-7d]]
-* Sony a6000
+* [[Sony a6000|https://www.amazon.com/Sony-Alpha-Mirrorless-Digital-Camera/dp/B00IEPJRW0/ref=sr_1_6?keywords=a6000+silver&qid=1554705794&s=electronics&sr=1-6]]
 
 ## Lenses
 
@@ -14,8 +14,6 @@ The photo and video gear keeps expanding. Video is new, the photo has been going
 * [[Canon EF 70-200 F/4 L IS USM|http://www.amazon.com/gp/product/B000I1X3W8]]
 * [[Canon EF 100-400 L F/4.5-5.6 L IS USM|http://www.bhphotovideo.com/c/product/162616-USA/Canon_2577A002AA_100_400mm_f_4_5_5_6L_IS_USM.html]]
 * [[Canon EF 100mm f/2.8 Macro USM|http://amzn.com/B00004XOM3]]
-<!—- * [[Kenko 1.4x PRO 300|http://www.amazon.com/gp/product/B002C6QC3E]] —->
-
 
 ## Other Gear
 
