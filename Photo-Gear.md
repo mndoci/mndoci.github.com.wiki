@@ -3,12 +3,10 @@ Over the past couple of years I've developed an interest in serious photography.
 ## Camera
 
 * Canon EOS 7D
-<!— * [[Canon Rebel XSi (450D)|http://www.amazon.com/gp/product/B0012YA85A/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0012YA85A]] —->
 * Sony a6000
 
 ## Lenses
 
-* [[Sigma 10-20mm F/4-5.6|http://amzn.com/B0007U00X0]]
 * [[Canon EF-S 17-55mm F/2.8 IS USM|http://www.amazon.com/gp/product/B000EW8074]]
 * [[Canon 40mm EF f/2.8 STM|http://www.amazon.com/gp/product/B00894YP00]]
 * [[Canon EF 50mm f/1.8 II|http://www.amazon.com/gp/product/B00007E7JU]]
@@ -44,12 +42,8 @@ Over the past couple of years I've developed an interest in serious photography.
 
 Gear that is either packed away or set to be sold
 
-* [[Tiffen 67mm UV protection filter|http://www.amazon.com/gp/product/B00004ZCJK/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00004ZCJK]]
-* [[Tiffen 52mm photo essentials filter kit|http://www.amazon.com/gp/product/B00004ZCKX/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B00004ZCKX]]
-* [[Tamron AF 28-75mm F/2.8|http://www.amazon.com/gp/product/B0000A1G05/ref=as_li_ss_tl?ie=UTF8&tag=businessbyt05-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=B0000A1G05]]
+* [[Tiffen 67mm UV protection filter|http://www.amazon.com/gp/product/B00004ZCJK]]
+* [[Tiffen 52mm photo essentials filter kit|http://www.amazon.com/gp/product/B00004ZCKX]]
+* [[Tamron AF 28-75mm F/2.8|http://www.amazon.com/gp/product/B0000A1G05]]
 
-## Wish List
 
-[[On Amazon|http://amzn.com/w/1SLMQYBJJC5AY]]
-
-*Note that some links on this page have Amazon Affiliate IDs*
