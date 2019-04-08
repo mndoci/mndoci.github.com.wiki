@@ -2,7 +2,7 @@ The photo and video gear keeps expanding. Video is new, the photo has been going
 
 ## Camera
 
-* Canon EOS 7D
+* [[Canon EOS 7D|https://www.usa.canon.com/internet/portal/us/home/products/details/cameras/eos-dslr-and-mirrorless-cameras/dslr/eos-7d]]
 * Sony a6000
 
 ## Lenses
@@ -27,6 +27,7 @@ The photo and video gear keeps expanding. Video is new, the photo has been going
     * [[Manfrotto 498RC2 ball head|http://www.amazon.com/gp/product/B002UOCWUK]]
     * [[Manfrotto 680B Monopod|http://amzn.com/B00009R6GE]]
     * [[Manfrotto 234 Monopod Tilt Head|http://amzn.com/B001A1POL8]]
+    * [[Manfrotto MKBFRC4-BH|https://www.amazon.com/dp/B00M8RQKS4/ref=psdc_499310_t3_B001GIPR5S]]
 * Filters
     * [[B+W 67mm Clear UV Haze filter|http://www.amazon.com/gp/product/B0000BZL8H]] (on the 70-200)
     * [[Hoya 77mm UV(0) Super Multi Coated filter|http://www.amazon.com/gp/product/B00009R9EQ]] (on the 17-55)
@@ -45,5 +46,3 @@ Gear that is either packed away or set to be sold
 * [[Tiffen 67mm UV protection filter|http://www.amazon.com/gp/product/B00004ZCJK]]
 * [[Tiffen 52mm photo essentials filter kit|http://www.amazon.com/gp/product/B00004ZCKX]]
 * [[Tamron AF 28-75mm F/2.8|http://www.amazon.com/gp/product/B0000A1G05]]
-
-
